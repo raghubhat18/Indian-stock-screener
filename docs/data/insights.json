@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-16T23:14:57Z",
+ "updatedAt": "2026-12-17T20:45:36Z",
  "model": "gemini-flash-lite-latest",
  "count": 31,
  "insights": {
   "HMAAGRO": {
-   "headline": "HMA Agro Faces Severe Correction After Massive Multi-Week Rally",
-   "summary": "The stock exhibits extreme short-term momentum with 30-day returns of 60.2%, trading near its 52-week high despite a sharp 9.99% single-day pullback. Valuation stands at an annual EPS of Rs.3.29, supported by robust business quality indicators including negligible debt and a solid ROE of 17.16%.",
-   "technicalView": "Price action shows a steep 9.99% drop today on a heavy volume surge of 5.07x against the 30-day average, currently sitting 10.0% below the 52-week high of Rs.46.13 and 77.6% above the 52-week low of Rs.23.38.",
-   "fundamentalView": "The company maintains strong capital efficiency with an ROE of 17.16% and a minimal debt-to-equity ratio of 0.009, offset by a thin net profit margin of 2.39% on revenue of Rs.6916.49 Cr.",
+   "headline": "HMA Agro Faces Severe Correction After Strong Multi-Week Rally",
+   "summary": "HMA Agro demonstrates robust short-term momentum despite a sharp daily correction, backed by strong asset utilisation and modest leverage. However, valuation reflects a low net profit margin of 2.39% against a substantial revenue base of Rs.6916.49 Cr. The business model yields a respectable return on equity of 17.16% while maintaining a very healthy debt-to-equity ratio of 0.009.",
+   "technicalView": "The stock plunged by 9.99% today on a massive volume surge of 5.07x over the 30-day average, trading near its 52-week high of Rs.46.13 and up 77.6% from its 52-week low of Rs.23.38.",
+   "fundamentalView": "The company delivers a solid ROE of 17.16% with negligible leverage at a debt-to-equity of 0.009, though thin net profit margins sit at 2.39%.",
    "positives": [
     "Virtually debt-free balance sheet with an exceptionally low debt-to-equity ratio of 0.009.",
-    "Strong capital efficiency demonstrated by a robust Return on Equity of 17.16%.",
-    "Substantial scale of operations generating annual revenue of Rs.6916.49 Cr with net profit of Rs.165.19 Cr."
+    "Strong capital efficiency demonstrated by a solid return on equity of 17.16%.",
+    "Substantial revenue generation scale reaching Rs.6916.49 Cr with an annual EPS of Rs.3.29."
    ],
    "concerns": [
-    "Extremely thin net profit margin of just 2.39% leaves little room for operational cost inflation.",
-    "High short-term volatility marked by a sharp 9.99% single-day correction after rapid recent gains.",
-    "Modest liquidity buffer reflected in a relatively tight current ratio of 1.26."
+    "Extremely thin net profit margin of 2.39% leaves little room for operational cost volatility.",
+    "Sharp single-day correction of 9.99% indicates heightened volatility near the 52-week high.",
+    "Modest current ratio of 1.26 highlights potential short-term liquidity constraints relative to scale."
    ],
-   "watchFor": "Volume stabilization and price action near the 52-week high of Rs.46.13 to gauge institutional buying interest following today's steep correction.",
+   "watchFor": "Volume normalization and price stabilization near the current price of Rs.41.52 following the sharp sell-off.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum",
@@ -29,21 +29,21 @@
    "changePct": -9.99
   },
   "BALAXI": {
-   "headline": "Balaxi Pharma Surges Amid Massive Volume And Tight Valuations",
-   "summary": "The stock demonstrates explosive short-term momentum with a 58.4 percent 10-day return alongside a 5.07x volume surge, though fundamental quality remains muted. Valuation is marked by a modest book value of Rs.45.12 against an annual EPS of Rs.0.26, supported by a healthy current ratio of 4.05. Business profitability is currently subdued, reflected in a low net profit margin of 0.52 percent and an ROE of 0.57 percent.",
-   "technicalView": "Price action is exceptionally strong, trading just 3.8 percent below its 52-week high of Rs.37.30 and 82.2 percent above its 52-week low of Rs.19.70, backed by a significant 5.07x volume surge over the 30-day average.",
-   "fundamentalView": "Fundamentals show low profitability with an ROE of 0.57 percent and a net profit margin of 0.52 percent on Rs.270.17 Cr revenue, balanced by a manageable debt-to-equity ratio of 0.224 and a strong current ratio of 4.05.",
+   "headline": "Balaxi Pharma Surges Amid Heavy Volume And Speculative Momentum",
+   "summary": "Balaxi Pharma displays aggressive short-term momentum with a 58.4% return over ten days, driven by a 5.07x volume surge. Despite high liquidity and a strong current ratio of 4.05, the business exhibits weak quality metrics marked by an ROE of 0.57% and a thin net profit margin of 0.52%. Valuation trades below book value at a price of Rs.35.89 against a book value per share of Rs.45.12.",
+   "technicalView": "The stock shows strong bullish price action, surging 6.91% today to trade near its 52-week high of Rs.37.30, up 82.2% from its 52-week low of Rs.19.70 on a 5.07x volume surge compared to the 30-day average.",
+   "fundamentalView": "The company reports a low ROE of 0.57% and a thin net profit margin of 0.52% on Rs.270.17 Cr revenue, though debt-to-equity is manageable at 0.224 and the stock trades at a discount to book value per share of Rs.45.12.",
    "positives": [
-    "Manageable financial leverage with a low debt-to-equity ratio of 0.224 across operations.",
-    "Strong short-term price momentum delivering a 58.4 percent return over the past 10 days.",
-    "Robust liquidity position indicated by a comfortable current ratio standing at 4.05."
+    "Manageable debt-to-equity ratio of 0.224 indicates conservative financial leverage within the specialized wholesale sector.",
+    "Strong liquidity position backed by a robust current ratio of 4.05 for current assets over liabilities.",
+    "Trading at a discount to book value with a share price of Rs.35.89 versus book value of Rs.45.12."
    ],
    "concerns": [
-    "Subdued return on equity capped at a very low level of 0.57 percent annually.",
-    "Thin profitability reflected in a net profit margin of only 0.52 percent on revenue.",
-    "Modest annual earnings per share of Rs.0.26 relative to the current market price."
+    "Extremely thin net profit margin of 0.52% yields a low net profit of only Rs.1.42 Cr on Rs.270.17 Cr revenue.",
+    "Subdued capital efficiency demonstrated by a meager return on equity of 0.57% and return on assets of 0.42%.",
+    "High short-term volatility with a 10-day return of 58.4% driven by speculative volume surges of 5.07x."
    ],
-   "watchFor": "Sustained volume levels above the 30-day average to confirm price stability near the 52-week high of Rs.37.30.",
+   "watchFor": "Sustained volume levels and price stability near the 52-week high of Rs.37.30 to determine if current momentum can hold.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum",
@@ -54,21 +54,21 @@
    "changePct": 6.91
   },
   "GREAVESCOT": {
-   "headline": "Greaves Cotton Rallies Sharply Near 52-Week Highs On Surge",
-   "summary": "The stock demonstrates exceptional short-term momentum with a 54.5 percent 30-day return, trading just 1.0 percent below its 52-week high of Rs.325.79. Valuation appears demanding given a low return on equity of 2.33 percent and thin net profit margins of 1.03 percent on revenue of Rs.3436.62 Cr. Business quality shows modest profitability with an annual EPS of Rs.4.6, though supported by a manageable debt to equity ratio of 0.22.",
-   "technicalView": "The price trades near its 52-week high of Rs.325.79, up 78.2 percent from its 52-week low of Rs.181.11, accompanied by a heavy volume surge of 3.34 times the 30-day average.",
-   "fundamentalView": "The company operates with a low ROE of 2.33 percent, a thin net profit margin of 1.03 percent, and a conservative debt to equity ratio of 0.22.",
+   "headline": "Greaves Cotton Surges 54 Percent Amid Massive Volume Expansion",
+   "summary": "The stock demonstrates extraordinary short-term momentum with a 54.5 percent thirty-day return near its 52-week high, contrasted against modest fundamental quality metrics including a low return on equity of 2.33 percent and thin net profit margins of 1.03 percent. Valuation appears stretched relative to current profitability, driven by heavy speculative interest reflected in a 3.34x volume surge.",
+   "technicalView": "Price action shows explosive momentum, trading just 1.0 percent below its 52-week high of Rs.325.79 and 78.2 percent above its 52-week low of Rs.181.11, backed by a significant 3.34x volume surge over the 30-day average.",
+   "fundamentalView": "The company operates with a low debt-to-equity ratio of 0.2154 and a healthy current ratio of 1.86, but exhibits weak profitability with an ROE of 2.33 percent, a net profit margin of 1.03 percent, and an annual EPS of Rs.4.6 on revenue of Rs.3436.62 Cr.",
    "positives": [
-    "Conservative financial leverage with a low debt to equity ratio of 0.2154.",
-    "Strong short-term price momentum delivering a 42.8 percent return over the past 10 days.",
-    "Healthy liquidity profile indicated by a current ratio of 1.86."
+    "Debt-to-equity ratio remains conservative at 0.2154, indicating manageable financial leverage",
+    "Current ratio of 1.86 provides adequate short-term liquidity buffer for operations",
+    "Revenue base stands solid at Rs.3436.62 Cr across the fiscal period"
    ],
    "concerns": [
-    "Subdued capital efficiency demonstrated by a low return on equity of just 2.33 percent.",
-    "Thin profitability reflected in a narrow net profit margin of only 1.03 percent.",
-    "Stock is trading near overextended levels, sitting just 1.0 percent below its 52-week high."
+    "Return on equity is exceptionally low at just 2.33 percent for shareholders",
+    "Net profit margin remains thin at 1.03 percent on Rs.35.29 Cr net profit",
+    "Stock trades near its 52-week high despite a modest annual EPS of Rs.4.6"
    ],
-   "watchFor": "Sustained trading volume above the 3.34x average to confirm continuation near the 52-week high of Rs.325.79.",
+   "watchFor": "Sustained volume levels above the 3.34x average to confirm continuation of the current rally near the 52-week high.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum",
@@ -79,22 +79,21 @@
    "changePct": -0.95
   },
   "MAKERSL": {
-   "headline": "Makers Laboratories Surges to 52-Week High on Massive Momentum",
-   "summary": "The stock exhibits explosive short-term momentum with a 64.7% ten-day return, though valuation and fundamental context remain sparse. Strong volume participation at 3.35x average underscores aggressive buying interest near the upper boundary of its yearly range.",
-   "technicalView": "The stock trades at its 52-week high of Rs.316.92, marking a 70.6% recovery from its low of Rs.185.72, supported by a significant volume surge of 3.35x the 30-day average.",
+   "headline": "Makers Laboratories Hits New 52-Week High on Massive Momentum",
+   "summary": "The stock demonstrates extraordinary short-term momentum with a 64.7% ten-day return alongside heavy volume participation. Valuation reflects extreme bullishness as the price trades at its 52-week peak. Fundamental data was not provided for this specific equity analysis.",
+   "technicalView": "Price action shows aggressive buying near the 52-week high of Rs.316.92, surging 70.6% above the 52-week low of Rs.185.72. Volume expanded significantly to 3.35x the 30-day average, confirming strong institutional or retail participation in the trend.",
    "fundamentalView": "No fundamental data available",
    "positives": [
-    "Delivered an exceptional 64.7% return over the trailing 10-day trading period.",
-    "Achieved a fresh 52-week high of Rs.316.92, sitting 70.6% above its yearly low.",
-    "Recorded robust institutional or retail participation with a 3.35x volume surge."
+    "The 10-day return of 64.7% highlights aggressive and sustained near-term buying momentum",
+    "Trading at the 52-week high of Rs.316.92 confirms zero immediate overhead price resistance",
+    "Volume surge of 3.35x relative to the 30-day average validates the price breakout"
    ],
    "concerns": [
-    "Extreme short-term gains of 59.1% over 30 days increase the risk of sharp mean reversion.",
-    "Trading exactly at the 52-week high leaves no immediate overhead price resistance zones for guidance.",
-    "Complete absence of fundamental valuation metrics obscures the underlying business margin and debt safety."
+    "Rapid appreciation of 70.6% from the 52-week low increases susceptibility to profit booking",
+    "Being at 0.0% from the 52-week high leaves no historical price buffer for pullbacks",
+    "The intense 30-day return of 59.1% indicates potentially overextended short-term valuation parameters"
    ],
-   "watchFor": "Sustained volume levels above the 3.35x average to confirm continuation of the current breakout momentum.",
-   "recommendation": "",
+   "watchFor": "Sustained volume levels above the 3.35x average during any potential intraday price consolidation phase",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum"
@@ -104,21 +103,21 @@
    "changePct": 1.45
   },
   "DCMSRIND": {
-   "headline": "Dcm Shriram Ind Trades Near Book Value Amid Moderate Returns",
-   "summary": "Dcm Shriram Ind exhibits modest profitability with a net profit margin of 3.59% and an ROE of 11.41% on revenue of 1160.12 Cr. The stock trades at a price of Rs.61.57, reflecting a mild daily gain of 0.75% while maintaining a book value per share of Rs.41.93. The business operates with elevated leverage reflected in a debt to equity ratio of 1.1625 and a current ratio of 1.12.",
-   "technicalView": "The stock is currently priced at Rs.61.57, registering a minor intraday gain of 0.75% with limited volume activity reported. Price action remains closely tied to its book value of Rs.41.93 and annual EPS of Rs.4.78.",
-   "fundamentalView": "The company delivers a return on equity of 11.41% and a net profit margin of 3.59% on an annual EPS of Rs.4.78. Leverage remains notable with a debt to equity ratio of 1.1625 alongside a modest current ratio of 1.12.",
+   "headline": "Dcm Shriram Ind Ltd Exhibits Moderate Returns And Leverage",
+   "summary": "Dcm Shriram Ind Ltd demonstrates moderate profitability with an annual EPS of Rs.4.78 and a net profit margin of 3.59%. The company maintains a return on equity of 11.41% alongside a leveraged balance sheet with a debt-to-equity ratio of 1.16.",
+   "technicalView": "The stock trades at Rs.61.57 with a marginal daily gain of 0.75%, reflecting quiet consolidation within the sugar sector.",
+   "fundamentalView": "The company posts a modest return on equity of 11.41% and a net profit margin of 3.59%, backed by a debt-to-equity ratio of 1.16.",
    "positives": [
-    "Demonstrates steady profitability by generating an annual net profit of 41.61 Cr on revenues of 1160.12 Cr.",
-    "Delivers a respectable return on equity of 11.41% supported by an annual EPS of Rs.4.78.",
-    "Maintains asset backing with a book value per share of Rs.41.93 against the current market price."
+    "Generated annual revenue of Rs.1160.12 Cr supported by a net profit of Rs.41.61 Cr.",
+    "Achieved an annual earnings per share of Rs.4.78 reflecting steady operational profitability.",
+    "Book value per share stands at Rs.41.93 providing a baseline asset valuation measure."
    ],
    "concerns": [
-    "Operates with a relatively high debt to equity ratio of 1.1625 increasing financial risk exposure.",
-    "Exhibits a thin net profit margin of 3.59% leaving little buffer against operational cost pressures.",
-    "Shows a tight current ratio of 1.12 indicating constrained short-term liquidity management capabilities."
+    "Debt to equity ratio of 1.1625 indicates elevated financial leverage and interest obligation risks.",
+    "Net profit margin remains constrained at a relatively thin 3.59% level.",
+    "Return on assets is subdued at 2.93% showing limited efficiency in asset utilization."
    ],
-   "watchFor": "Changes in the debt to equity ratio and liquidity levels reflected in the current ratio during upcoming quarterly results.",
+   "watchFor": "Changes in net profit margins and debt reduction progress in subsequent quarterly financial results.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum",
@@ -129,21 +128,21 @@
    "changePct": 0.75
   },
   "BALKRISHNA": {
-   "headline": "Balkrishna Paper Mills Hits 52-Week High on Massive Volume Surge",
-   "summary": "The stock demonstrates explosive short-term momentum with a 58.8% return over ten days, accompanied by severe fundamental distress characterized by deeply negative profit margins and negative equity. The business quality is currently weak due to persistent losses and extreme balance sheet leverage pressures.",
-   "technicalView": "The stock surged 17.68% today to hit its 52-week high of Rs.24.16, marking a 69.9% recovery from its 52-week low of Rs.14.22 on heavy volume that is 5.52x the 30-day average.",
-   "fundamentalView": "Return on Equity stands weak at 3.71%, net profit margin is deeply negative at -137.7% on revenue of Rs.4.73 Cr, and book value per share is negative at Rs.-54.45.",
+   "headline": "Balkrishna Paper Mills surges to 52-week high on massive volume",
+   "summary": "The stock demonstrates extreme short-term momentum with a 58.8% gain over ten days, hitting its 52-week high today. However, fundamentals remain severely distressed, highlighted by a negative ROE of 3.71% and a deeply negative net profit margin of -137.7%. Business quality is currently compromised by extreme financial strain, reflected in a negative book value and negligible current ratio.",
+   "technicalView": "The stock hit its 52-week high of Rs.24.16 today, surging 17.68% amid massive buying interest. Trading volume spiked to 5.52 times the 30-day average, confirming strong short-term bullish momentum off the 52-week low of Rs.14.22.",
+   "fundamentalView": "The company exhibits weak fundamentals with a negative ROE of 3.71% and a net profit margin of -137.7% on revenue of Rs.4.73 Cr. Annual EPS stands at Rs.-2.02, alongside a negative book value per share of Rs.-54.45 and a critical current ratio of 0.08.",
    "positives": [
-    "Delivered an exceptional 58.8% return over the trailing 10-day period",
-    "Recorded a massive volume surge of 5.52x compared to the 30-day average",
-    "Reached its 52-week high of Rs.24.16, surging 69.9% above the 52-week low"
+    "Stock price surged by 17.68% today to reach a new 52-week high of Rs.24.16.",
+    "Exceptional trading volume recorded at 5.52 times the 30-day average, signaling intense market participation.",
+    "Strong short-term price momentum delivered a 58.8% return over the trailing 10-day period."
    ],
    "concerns": [
-    "Net profit margin remains deeply negative at -137.7% with a net loss of Rs.6.52 Cr",
-    "Book Value per Share is deeply negative at Rs.-54.45 indicating severe distress",
-    "Current Ratio is critically low at 0.08 raising serious liquidity concerns"
+    "Net profit margin remains severely distressed at -137.7% alongside a net loss of Rs.6.52 Cr.",
+    "Book value per share is deeply negative at Rs.-54.45, reflecting significant capital erosion.",
+    "Current ratio sits at an alarming 0.08, indicating acute short-term liquidity and solvency pressures."
    ],
-   "watchFor": "Sustained volume continuation above the 5.52x average to test if the 52-week high breakout holds.",
+   "watchFor": "Sustained trading volume above the 5.52x average to determine if the current breakout can hold.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum",
@@ -155,20 +154,20 @@
   },
   "JLHL": {
    "headline": "Jupiter Life Line Hospitals Surges To New 52-Week High",
-   "summary": "Jupiter Life Line Hospitals exhibits powerful momentum with a 42.7 percent thirty-day return and heavy volume. The business maintains solid quality backed by a 13.27 percent net profit margin and low debt-to-equity. However, valuation appears elevated following the sharp breakout to current price levels.",
-   "technicalView": "The stock hit a new 52-week high of Rs.345.30, marking a 44.1 percent recovery from its low. Trading volume surged to 5.63 times the 30-day average amid strong upward price action.",
-   "fundamentalView": "The company demonstrates sound fundamentals with an ROE of 12.89 percent, a low debt-to-equity ratio of 0.33, and a strong current ratio of 3.02.",
+   "summary": "Jupiter Life Line Hospitals exhibits massive short-term momentum with a 42.7% 30-day return alongside heavy volume participation. The company demonstrates solid fundamental quality supported by a 13.27% net profit margin and low leverage. Valuation remains elevated as the stock trades right at its 52-week high of Rs.345.30.",
+   "technicalView": "The stock hit a new 52-week high of Rs.345.30 with a massive 5.63x volume surge, capping off a stellar 42.7% 30-day return. It is currently trading 44.1% above its 52-week low of Rs.239.65, reflecting strong aggressive buying momentum.",
+   "fundamentalView": "The company maintains a healthy financial profile with an ROE of 12.89%, a comfortable debt-to-equity ratio of 0.33, and a strong net profit margin of 13.27%. Annual EPS stands at Rs.29.59 on revenue of Rs.1499.79 Cr.",
    "positives": [
-    "Robust net profit margin of 13.27 percent on annual revenue of Rs.1499.79 Cr",
-    "Conservative financial leverage indicated by a low debt-to-equity ratio of 0.33",
-    "Strong short-term momentum reflected in a 42.7 percent return over thirty days"
+    "Delivered an impressive 42.7% return over the last 30 trading days.",
+    "Maintains a healthy net profit margin of 13.27% on revenue of Rs.1499.79 Cr.",
+    "Conservative capital structure supported by a low debt-to-equity ratio of 0.33."
    ],
    "concerns": [
-    "Trading at the absolute 52-week high of Rs.345.30 increases near-term pullback risks",
-    "Volume surge of 5.63x the average may signal temporary blow-off buying pressure",
-    "Moderate return on equity of 12.89 percent relative to premium valuation multiples"
+    "Stock is trading at its 52-week high of Rs.345.30, increasing near-term correction risks.",
+    "Return on Equity of 12.89% is moderate relative to high-growth healthcare peers.",
+    "Massive 5.63x volume surge could indicate potential short-term buying exhaustion or overextension."
    ],
-   "watchFor": "Sustained volume levels above the 30-day average to confirm continuation of the breakout.",
+   "watchFor": "Sustained volume levels above the 30-day average to confirm price stability near the new 52-week high.",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum"
@@ -178,21 +177,21 @@
    "changePct": 15.87
   },
   "PERMAGN": {
-   "headline": "Permanent Magnets Exhibits Strong Momentum Near Fifty-Two Week High",
-   "summary": "The stock demonstrates exceptional short-term momentum with a 46.4 percent thirty-day return, trading close to its fifty-two week high. Volume expansion accompanies the recent price surge, highlighting strong market participation in the name. Fundamental data is entirely absent from the provided dataset, necessitating reliance purely on price action.",
-   "technicalView": "The stock is trading at Rs. 1258.15, sitting just 5.8 percent below its fifty-two week high of Rs. 1335.90 and 46.8 percent above its fifty-two week low of Rs. 856.90. Volume surged significantly to 3.18 times the thirty-day average, supported by a strong 3.40 percent daily gain and a 46.4 percent thirty-day return.",
-   "fundamentalView": "No fundamental data available",
+   "headline": "Permanent Magnets Exhibits Strong Momentum Near 52-Week Highs",
+   "summary": "The stock demonstrates robust momentum with a 46.4 percent 30-day return, trading just 5.8 percent below its 52-week high of Rs.1335.90. No fundamental data is available to assess underlying business quality or valuation metrics. Price action is supported by strong buying interest and surging trading volumes.",
+   "technicalView": "The stock trades in a strong uptrend at Rs.1258.15, sitting 46.8 percent above its 52-week low of Rs.856.90 and 5.8 percent below its 52-week high. Volume surge is notable at 3.18 times the 30-day average.",
+   "fundamentalView": "No fundamental data available for ROE, debt, margins, or valuation assessment.",
    "positives": [
-    "Robust thirty-day return of 46.4 percent indicates aggressive short-term buying momentum.",
-    "Current price of Rs. 1258.15 is only 5.8 percent away from the fifty-two week high.",
-    "High volume surge of 3.18 times the thirty-day average confirms strong buyer interest."
+    "Delivered a strong 30-day return of 46.4 percent reflecting aggressive buying momentum",
+    "Trading close to the 52-week high of Rs.1335.90 at just 5.8 percent discount",
+    "Experienced a significant volume surge of 3.18 times the 30-day average trading volume"
    ],
    "concerns": [
-    "Steep appreciation of 46.4 percent over thirty days increases the risk of sharp mean reversion.",
-    "Trading near the fifty-two week high of Rs. 1335.90 may invite immediate profit booking.",
-    "Complete absence of fundamental and financial metrics prevents any valuation or balance sheet assessment."
+    "Proximity to the 52-week high of Rs.1335.90 increases risk of profit booking",
+    "Rapid 30-day return of 46.4 percent suggests potential overbought technical conditions in the short term",
+    "Absence of fundamental data prevents evaluation of underlying business metrics and debt levels"
    ],
-   "watchFor": "Sustained volume levels above the 3.18x average to confirm a decisive breakout past the Rs. 1335.90 fifty-two week high.",
+   "watchFor": "Sustained trading volume above the 3.18x average to confirm strength near the 52-week high",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum"
@@ -202,21 +201,21 @@
    "changePct": 3.4
   },
   "BONFIG": {
-   "headline": "Bonfiglioli Transmissions exhibits strong momentum near 52-week highs",
-   "summary": "The stock demonstrates exceptional 30-day momentum with a 39.8 percent surge, trading just 2.7 percent below its 52-week high of Rs.825.50. Volume activity remains subdued relative to the 30-day average at 0.35x during this consolidation phase. Fundamental metrics are presently unavailable for deeper financial quality assessment.",
-   "technicalView": "The price action maintains a firm upward trend trading near the 52-week high of Rs.825.50 after recovering from the low of Rs.574.50, though current volume is muted at 0.35x the 30-day average.",
+   "headline": "Bonfiglioli Trans Limited Shows Strong 39 Percent Monthly Momentum",
+   "summary": "The stock demonstrates exceptional short-term momentum with a 39.8 percent 30-day return, trading just 2.7 percent below its 52-week high of Rs.825.50. Valuation and fundamental details remain constrained as fundamental data is not available in the provided metrics. Trading activity reflects consolidation with a below-average volume surge of 0.35x.",
+   "technicalView": "Price action remains near the 52-week high of Rs.825.50 after surging 39.8 percent over the last 30 days from a low of Rs.574.50, though current volume is subdued at 0.35x the 30-day average.",
    "fundamentalView": "No fundamental data available",
    "positives": [
-    "Delivered a robust 30-day return of 39.8 percent showcasing strong near-term buying interest",
-    "Trading near the 52-week high of Rs.825.50 reflecting sustained bullish market sentiment",
-    "Maintained positive short-term momentum with a 1.1 percent gain over the last ten days"
+    "Delivered a robust 39.8 percent return over the trailing 30-day trading period",
+    "Trading near the 52-week high of Rs.825.50, sitting only 2.7 percent below peak",
+    "Recovered strongly by 39.8 percent from its 52-week low of Rs.574.50"
    ],
    "concerns": [
-    "Volume surge is low at 0.35x against the 30-day average indicating weaker participation on recent moves",
-    "Proximity to the 52-week high of Rs.825.50 increases vulnerability to near-term profit booking",
-    "Absence of fundamental and financial data limits visibility on underlying business quality and valuation"
+    "Volume surge is currently low at 0.35x against the 30-day average volume",
+    "Daily momentum has stalled slightly with a negligible change of minus 0.03 percent",
+    "Proximity to the 52-week high increases susceptibility to near-term profit booking"
    ],
-   "watchFor": "Volume expansion above the 30-day average to confirm continuation near the 52-week high of Rs.825.50.",
+   "watchFor": "A decisive volume breakout above the 52-week high of Rs.825.50 to confirm continuation",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum"
@@ -226,21 +225,21 @@
    "changePct": -0.03
   },
   "SMT": {
-   "headline": "Sahajanand Medical Tech Pulls Back After Strong Recent Gains",
-   "summary": "The stock demonstrates strong medium-term momentum with a 39.8% 30-day return despite a recent 4.60% daily correction. Valuation reflects proximity to its 52-week high of Rs.557.45, sitting only 5.3% below the peak. Business quality context remains limited due to the absence of fundamental financial metrics in the provided dataset.",
-   "technicalView": "Price action shows a minor correction of -4.60% today, though the stock remains up 39.8% over 30 days near its 52-week high of Rs.557.45. Trading volume is subdued at 0.19x of the 30-day average, indicating lighter participation during the pullback from the low of Rs.377.65.",
+   "headline": "Sahajanand Medical Tech Witnesses Profit Booking After Strong Rally",
+   "summary": "The stock demonstrates strong short-term momentum with a 39.8% thirty-day return despite a 4.60% daily drop. Valuation reflects proximity to its yearly peak while business fundamentals lack reported metrics.",
+   "technicalView": "Price action shows profit booking down 5.3% from its 52-week high of Rs.557.45 on low volume surge of 0.19x.",
    "fundamentalView": "No fundamental data available",
    "positives": [
-    "Delivered a strong 30-day return of 39.8% reflecting robust short-term buying interest.",
-    "Current price of Rs.527.85 trades close to the 52-week high of Rs.557.45.",
-    "Maintains a solid buffer of 39.8% above the 52-week low of Rs.377.65."
+    "Impressive 30-day return of 39.8% highlights strong aggressive buying interest recently",
+    "Current price of Rs.527.85 sits comfortably above the 52-week low of Rs.377.65",
+    "Trading only 5.3% away from its 52-week high of Rs.557.45"
    ],
    "concerns": [
-    "Experienced a sharp single-day correction of 4.60% from recent elevated price levels.",
-    "Volume surge is low at 0.19x against the 30-day average, signaling weak buying conviction.",
-    "Trading within 5.3% of its 52-week high increases vulnerability to profit-booking pressures."
+    "Significant daily decline of 4.60% indicates sudden short-term profit booking pressure",
+    "Low volume surge of 0.19x against thirty-day average suggests lack of strong institutional buying",
+    "Recent 10-day return dipped by 1.1% showing stalling near yearly peak resistance"
    ],
-   "watchFor": "Volume recovery above the 30-day average to confirm buyer participation near the 52-week high.",
+   "watchFor": "Volume expansion during any attempt to clear the 52-week high of Rs.557.45",
    "category": "Top Momentum",
    "categories": [
     "Top Momentum"
@@ -250,19 +249,19 @@
    "changePct": -4.6
   },
   "ENERGYDEV": {
-   "headline": "Energy Development Company Faces Margin Pressures Amid Negative Net Worth",
-   "summary": "The stock shows stagnant 30-day momentum with a 0.1% return, though it trades near its 52-week high of Rs.15.56. Fundamental quality is severely constrained by negative net worth, a net profit margin of -0.52%, and an annual EPS of Rs.-0.05. Valuation reflects high risk given a negative book value per share of Rs.-0.57 and a low current ratio of 0.36.",
-   "technicalView": "The stock trades at Rs.14.32, sitting 8.0% below its 52-week high of Rs.15.56 and 12.0% above its 52-week low of Rs.12.79, accompanied by a subdued volume surge of 0.68x.",
-   "fundamentalView": "The company reports a negative ROA of -0.13%, a negative net profit margin of -0.52%, and a negative book value per share of Rs.-0.57, though the reported ROE stands at 8.96%.",
+   "headline": "Energy Development Company trades near highs with weak fundamentals",
+   "summary": "The stock shows mild short-term consolidation with a 0.1% thirty-day return despite a recent 8% pullback. Valuation reflects negative earnings and book value with a net profit margin of -0.52%. Business quality is constrained by negative net worth and low liquidity metrics.",
+   "technicalView": "Price action is consolidating at Rs.14.32, sitting 8.0% below its 52-week high of Rs.15.56 and 12.0% above its 52-week low of Rs.12.79, accompanied by below-average volume at 0.68x the 30-day average.",
+   "fundamentalView": "The company reports a negative ROE of 8.96%, a negative net profit margin of -0.52%, and a book value per share of Rs.-0.57 on revenue of Rs.46.25 Cr.",
    "positives": [
-    "Current price of Rs.14.32 sits comfortably 12.0% above the 52-week low of Rs.12.79.",
-    "Reported Return on Equity stands at a positive 8.96% despite wider operational challenges.",
-    "Company generated annual revenue of Rs.46.25 Cr across its operational segments."
+    "Stock is trading closer to the 52-week high of Rs.15.56 than the low of Rs.12.79",
+    "Generated revenue of Rs.46.25 Cr demonstrating baseline operational scale across periods",
+    "Maintains a 30-day return of 0.1% reflecting relative price stability over the month"
    ],
    "concerns": [
-    "Book value per share is negative at Rs.-0.57, indicating severe erosion of shareholder equity.",
-    "Current ratio of 0.36 highlights substantial short-term liquidity risks and working capital deficits.",
-    "Net profit margin of -0.52% results in a net loss of Rs.-0.24 Cr for the year."
+    "Negative book value per share of Rs.-0.57 indicates liabilities exceed total assets",
+    "Current ratio of 0.36 highlights severe short-term liquidity and solvency pressures",
+    "Negative net profit of Rs.-0.24 Cr and negative EPS of Rs.-0.05 erode profitability"
    ],
    "watchFor": "Improvement in the current ratio above 1.0 to alleviate severe short-term liquidity and working capital pressures.",
    "category": "Top Fundamentals",
@@ -275,21 +274,21 @@
    "changePct": 2.36
   },
   "MCLEODRUSS": {
-   "headline": "Mcleod Russel Trades Near 52-Week Low Amid Negative Profitability",
-   "summary": "The stock shows weak short-term momentum with a 30-day return of -11.6% and trades close to its 52-week low of Rs.41.51. Despite a high ROE of 244.6%, the business faces severe distress reflected in a negative net profit margin of -10.7% and negative book value.",
-   "technicalView": "The stock is hovering near its 52-week low of Rs.41.51, currently down 18.3% from its 52-week high of Rs.51.51. Trading volume remains subdued with a modest surge of 1.02x against the 30-day average amid ongoing negative short-term returns.",
-   "fundamentalView": "The company exhibits severe financial distress with a negative net profit of Rs.-123.5 Cr, negative book value per share of Rs.-4.83, and a weak current ratio of 0.23 despite a distorted ROE of 244.6%.",
+   "headline": "Mcleod Russel Tests 52-Week Lows Amid Severe Financial Distress",
+   "summary": "The stock exhibits persistent downward momentum with 30-day returns down 11.6% while trading near its 52-week low of Rs.41.51. Valuation metrics reflect profound balance sheet stress with a negative book value per share of Rs.-4.83 and negative net profit margins of -10.7%. Business quality is severely compromised by deeply negative equity and poor asset returns despite reported annual revenue of Rs.1154.39 Cr.",
+   "technicalView": "Price action shows persistent weakness, sitting only 1.4% above its 52-week low of Rs.41.51 and 18.3% below its high of Rs.51.51, accompanied by a muted 1.02x volume surge.",
+   "fundamentalView": "Fundamentals reflect severe distress characterized by a negative book value of Rs.-4.83 per share, a weak current ratio of 0.23, and a net loss of Rs.-123.5 Cr yielding a -10.7% net margin.",
    "positives": [
-    "Substantial annual revenue generation standing at Rs.1154.39 Cr across operations.",
-    "Remarkable reported Return on Equity of 244.6% reflecting capital structure anomalies.",
-    "Trading near the 52-week low of Rs.41.51 offering potential bottom-fishing interest."
+    "Significant annual revenue generation standing at a robust Rs.1154.39 Cr across operations",
+    "High reported Return on Equity figure of 244.6% driven by capital structure distortions",
+    "Trading near the 52-week low of Rs.41.51 offering extreme lower-bound valuation proximity"
    ],
    "concerns": [
-    "Negative net profit margin of -10.7% resulting in a net loss of Rs.-123.5 Cr.",
-    "Alarmingly low current ratio of 0.23 indicating severe short-term liquidity constraints.",
-    "Negative book value per share of Rs.-4.83 highlighting complete erosion of equity."
+    "Deeply negative book value per share of Rs.-4.83 indicating severe capital erosion",
+    "Critically low current ratio of 0.23 highlighting immediate liquidity and solvency risks",
+    "Persistent net losses resulting in a negative net profit margin of -10.7%"
    ],
-   "watchFor": "Monitor any corporate restructuring or debt resolution announcements to address the severe liquidity deficit.",
+   "watchFor": "Watch for any corporate restructuring announcements or debt resolution updates addressing the critical current ratio of 0.23.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals",
@@ -300,21 +299,21 @@
    "changePct": 1.4
   },
   "GMRAIRPORT": {
-   "headline": "GMR Airports Shows Solid 30-Day Momentum Despite Negative ROE",
-   "summary": "The stock demonstrates strong 30-day momentum with a 10.0% return while trading near its 52-week high of Rs.105.00. Valuation and balance sheet quality face severe pressures indicated by a negative ROE of -30.49% and negative book value of Rs.-1.47. Despite generating Rs.14807.41 Cr in revenue, the company struggles with a weak current ratio of 0.77 and negative debt-to-equity metrics.",
-   "technicalView": "The stock trades at Rs.99.26, sitting just 5.5% below its 52-week high of Rs.105.00 and 14.9% above its 52-week low of Rs.86.38. Volume remains subdued with a volume surge of 0.85x against the 30-day average, alongside a mild 10-day return of 0.3%.",
-   "fundamentalView": "The company reports a negative ROE of -30.49% and a negative book value per share of Rs.-1.47 alongside a concerning current ratio of 0.77. Net profit margin stands at 3.19% on revenue of Rs.14807.41 Cr, yielding an annual EPS of Rs.0.17.",
+   "headline": "GMR Airports shows solid monthly gains despite weak returns",
+   "summary": "The stock delivered a strong 30-day return of 10.0% despite trading near its 52-week high of Rs.105.00. Business quality is hindered by a negative return on equity of -30.49% and a low current ratio of 0.77. Valuation reflects high capital intensity with negative book value per share of Rs.-1.47 against an annual EPS of Rs.0.17.",
+   "technicalView": "The stock trades at Rs.99.26, sitting 5.5% below its 52-week high of Rs.105.00 and 14.9% above its 52-week low of Rs.86.38, supported by a 30-day return of 10.0% and a volume surge of 0.85x.",
+   "fundamentalView": "The company reports a net profit margin of 3.19% on revenue of Rs.14807.41 Cr, but exhibits structural weakness with an ROE of -30.49% and negative book value of Rs.-1.47.",
    "positives": [
-    "Delivered a strong 30-day return of 10.0% demonstrating robust short-term price momentum.",
-    "Achieved substantial annual revenue of Rs.14807.41 Cr reflecting large-scale airport operations.",
-    "Maintained positive net profit of Rs.472.39 Cr resulting in a net profit margin of 3.19%."
+    "Generated substantial annual revenue of Rs.14807.41 Cr backed by a positive net profit of Rs.472.39 Cr",
+    "Delivered solid short-term momentum with a 30-day return of 10.0% touching Rs.99.26",
+    "Maintained a positive net profit margin of 3.19% alongside an annual EPS of Rs.0.17"
    ],
    "concerns": [
-    "Extremely weak capital structure reflected by a negative Return on Equity of -30.49%.",
-    "Negative book value per share of Rs.-1.47 indicates liabilities exceeding total tangible assets.",
-    "Sub-optimal liquidity position highlighted by a current ratio of 0.77 falling below the threshold of one."
+    "Reported a deeply negative return on equity of -30.49% indicating severe capital destruction",
+    "Exhibits a weak liquidity position with a current ratio standing below unity at 0.77",
+    "Carries a negative book value per share of Rs.-1.47 reflecting strained long-term solvency"
    ],
-   "watchFor": "Volume expansion above the current 0.85x average to test the 52-week high resistance of Rs.105.00.",
+   "watchFor": "Improvement in the current ratio above 1.0 to alleviate immediate short-term liquidity pressures.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals",
@@ -326,20 +325,20 @@
   },
   "GLOBALVECT": {
    "headline": "Global Vectra Helicorp Shows High ROE Amid Negative Margins",
-   "summary": "The stock demonstrates modest 30-day momentum at 1.0% despite a recent 2.22% daily decline and trades near its 52-week high of Rs.132.48. Valuation metrics reflect distress with a negative book value per share of Rs.-5.79 and a net profit margin of -6.19%. Business quality appears strained due to a low current ratio of 0.45 and negative net profit of Rs.-32.29 Cr against Rs.521.41 Cr revenue.",
-   "technicalView": "The stock trades at Rs.123.24, sitting 7.0% below its 52-week high of Rs.132.48 and 11.7% above its 52-week low of Rs.110.31, accompanied by a subdued volume surge of 0.60x versus the 30-day average.",
-   "fundamentalView": "The company registers an exceptionally high ROE of 398.47% and a negative debt-to-equity ratio of -12.2834, offset by a negative net profit margin of -6.19% and negative book value of Rs.-5.79 per share.",
+   "summary": "The stock demonstrates short-term consolidation with a 30-day return of 1.0% despite a recent 10-day pullback of 6.5%. Valuation metrics reflect an extreme anomaly driven by negative book value per share of Rs.-5.79. Business quality is mixed, highlighted by robust revenue generation of Rs.521.41 Cr alongside a net loss of Rs.-32.29 Cr.",
+   "technicalView": "Price action trades at Rs.123.24, sitting 7.0% below its 52-week high of Rs.132.48 and 11.7% above its 52-week low of Rs.110.31. Volume remains subdued at 0.60x the 30-day average during this minor retracement.",
+   "fundamentalView": "Return on Equity stands at an exceptional 398.47%, though distorted by negative equity and a book value of Rs.-5.79 per share. Net profit margin is negative at -6.19% on revenue of Rs.521.41 Cr, accompanied by a weak current ratio of 0.45.",
    "positives": [
-    "Delivers an exceptionally high return on equity of 398.47% based on reported figures",
-    "Generates substantial annual revenue of Rs.521.41 Cr from helicopter charter operations",
-    "Maintains a positive 30-day return of 1.0% despite short-term pullbacks"
+    "Substantial annual revenue of Rs.521.41 Cr demonstrates significant scale in helicopter services sector.",
+    "Reported annual earnings per share of Rs.23.06 despite broader net profitability challenges.",
+    "Stock maintains a buffer of 11.7% above its 52-week low of Rs.110.31."
    ],
    "concerns": [
-    "Reports a negative net profit of Rs.-32.29 Cr yielding a -6.19% net profit margin",
-    "Exhibits a concerning current ratio of 0.45 indicating severe short-term liquidity pressures",
-    "Carries a negative book value per share of Rs.-5.79 reflecting capital erosion"
+    "Negative net profit margin of -6.19% resulting in a net loss of Rs.-32.29 Cr.",
+    "Book value per share is negative at Rs.-5.79, indicating severe capital erosion.",
+    "Current ratio of 0.45 highlights potential short-term liquidity and working capital pressures."
    ],
-   "watchFor": "Monitor upcoming quarterly financial results for any improvement in net profit margins and liquidity ratios.",
+   "watchFor": "Improvement in net profit margins above zero to validate bottom-line operational turnaround.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals",
@@ -350,21 +349,21 @@
    "changePct": -2.22
   },
   "CPEDU": {
-   "headline": "Career Point Edutech exhibits strong profitability despite recent momentum pullback",
-   "summary": "The stock demonstrates short-term negative momentum with a 10-day return of minus 8.8 percent while trading close to its 52-week high of Rs.192.14. Business quality is exceptionally high, underpinned by a robust return on equity of 30.28 percent and a high net profit margin of 44.81 percent. Valuation reflects these fundamental strengths with an annual EPS of Rs.12.62 and a debt-free capital structure.",
-   "technicalView": "Price action shows a cooling trend with a 10-day return of -8.8% and a 30-day return of -3.1%, currently trading at Rs.175.10 which is 8.9% below the 52-week high of Rs.192.14 and 7.6% above the 52-week low of Rs.162.68 on subdued volume of 0.74x the 30-day average.",
-   "fundamentalView": "The company exhibits elite operational efficiency with a Return on Equity of 30.28%, a stellar Net Profit Margin of 44.81%, and zero debt with a Debt to Equity ratio of 0.0.",
+   "headline": "Career Point Edutech Exhibits Strong Fundamentals Amid Short-Term Correction",
+   "summary": "The stock is experiencing a short-term consolidation with a 10-day return of -8.8%, currently trading near its 52-week high of Rs.192.14. Business quality is exceptionally robust, highlighted by a stellar net profit margin of 44.81% and a zero debt-to-equity structure. Valuations are supported by strong earnings generation, yielding an annual EPS of Rs.12.62 and an ROE of 30.28%.",
+   "technicalView": "Price action shows a minor pullback of 2.80% today, hovering near the upper end of its 52-week range of Rs.162.68 to Rs.192.14. Trading volume is subdued at 0.74x the 30-day average, indicating a lack of aggressive selling pressure during this correction.",
+   "fundamentalView": "The company boasts pristine fundamentals with zero debt, a high return on equity of 30.28%, and an outstanding net profit margin of 44.81%. Liquidity is extremely strong with a current ratio of 8.07, while annual EPS stands at Rs.12.62 on revenue of Rs.51.23 Cr.",
    "positives": [
-    "Exceptional return on equity of 30.28 percent reflects outstanding capital allocation efficiency",
-    "Debt-free balance sheet with zero debt to equity ensures robust financial stability",
-    "High net profit margin of 44.81 percent highlights superior pricing power and cost control"
+    "Zero debt-to-equity ratio ensures a pristine balance sheet with zero financial leverage risk.",
+    "Outstanding net profit margin of 44.81% demonstrates exceptional pricing power and operational efficiency.",
+    "Robust return on equity of 30.28% highlights highly effective capital allocation by management."
    ],
    "concerns": [
-    "Short-term downward momentum with a 10-day return of minus 8.8 percent",
-    "Subdued trading volume at 0.74x the 30-day average indicates weak buying interest",
-    "Trading close to the upper end of the 52-week range limiting immediate upside potential"
+    "Subdued trading volume at 0.74x the 30-day average suggests waning short-term market participation.",
+    "Recent negative momentum shows a 10-day return of -8.8% and a 30-day return of -3.1%.",
+    "Trading near the 52-week high of Rs.192.14 leaves limited margin of safety for new buyers."
    ],
-   "watchFor": "A rebound in trading volume above the 30-day average accompanied by a break above the 52-week high of Rs.192.14.",
+   "watchFor": "A breakout above the 52-week high of Rs.192.14 backed by a surge in trading volume above the 30-day average.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -374,21 +373,21 @@
    "changePct": -2.8
   },
   "CRIZAC": {
-   "headline": "Crizac Limited Exhibits Stellar Margins Amid Near-Term Momentum Slump",
-   "summary": "The stock faces short-term consolidation with negative 10-day and 30-day returns of 5.6% and 7.2% respectively, while trading 9.9% below its 52-week high. Valuation is supported by exceptional fundamental metrics, highlighted by a debt-free balance sheet, a massive 62.59% net profit margin, and an impressive ROE of 30.05%.",
-   "technicalView": "The stock is currently trading at Rs.145.02, sitting 5.4% above its 52-week low of Rs.137.56 and 9.9% below its 52-week high of Rs.160.99. Volume is subdued with a volume surge of 0.41x compared to the 30-day average, reflecting a lack of buying momentum.",
-   "fundamentalView": "The company boasts pristine fundamentals featuring an outstanding 30.05% ROE, zero debt with a D/E ratio of 0.0, and an extraordinary net profit margin of 62.59%.",
+   "headline": "Crizac Limited Exhibits Stellar Profitability Amid Recent Momentum Pullback",
+   "summary": "Crizac demonstrates exceptional business quality with an elite net profit margin of 62.59% and zero debt, despite short-term negative momentum reflected in a 30-day return of -7.2%. The stock trades at a demanding valuation multiple of 15.20x EPS based on its annual earnings of Rs.9.54 against the current price of Rs.145.02.",
+   "technicalView": "The stock is consolidating near its 52-week low of Rs.137.56, currently sitting 9.9% below its 52-week high of Rs.160.99 with subdued volume at 0.41x the 30-day average.",
+   "fundamentalView": "The company boasts an outstanding ROE of 30.05%, pristine debt-free status with a Debt-to-Equity ratio of 0.0, and a towering Net Profit Margin of 62.59%.",
    "positives": [
-    "Achieved an exceptional net profit margin of 62.59% on revenues of Rs.266.58 Cr.",
-    "Maintains a pristine balance sheet with zero debt, resulting in a Debt to Equity ratio of 0.0.",
-    "Delivered a robust Return on Equity of 30.05% alongside a strong Return on Assets of 29.16%."
+    "Achieved an exceptional net profit margin of 62.59% on total revenue of Rs.266.58 Cr.",
+    "Maintains a pristine balance sheet with zero debt, resulting in a Debt-to-Equity ratio of 0.0.",
+    "Delivered a robust Return on Equity (ROE) of 30.05% supported by strong asset utilization."
    ],
    "concerns": [
-    "Experiencing a short-term downward price momentum with a 30-day return of negative 7.2%.",
-    "Trading close to its 52-week low of Rs.137.56, currently sitting just 5.4% above this floor.",
-    "Subdued trading interest indicated by a low volume surge of 0.41x against the 30-day average."
+    "Experiencing negative short-term momentum with a 10-day return of -5.6% and 30-day return of -7.2%.",
+    "Trading volume remains weak at 0.41x of the 30-day average, indicating subdued market participation.",
+    "Stock price lingers near its 52-week low of Rs.137.56, standing 5.4% above the bottom threshold."
    ],
-   "watchFor": "A pickup in trading volume surpassing the 30-day average to signal a potential reversal from current near-low levels.",
+   "watchFor": "A volume breakout above the 30-day average signaling a reversal from the current 52-week low territory.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -398,21 +397,21 @@
    "changePct": 0.17
   },
   "GOCLCORP": {
-   "headline": "GOCL Corporation Demonstrates Exceptional ROE Despite Recent Price Correction",
-   "summary": "The stock exhibits short-term downward momentum with a 10.9% decline over thirty days, trading near its 52-week low. Valuation reflects extreme distortion driven by massive non-operating profits dwarfing core revenue. Fundamental quality shows pristine debt-free operations alongside extraordinary return metrics.",
-   "technicalView": "The stock remains in a corrective phase, trading at Rs.326.85, down 11.4% from its 52-week high of Rs.368.70 and just 3.5% above its 52-week low of Rs.315.65 on subdued volume of 0.49x the 30-day average.",
-   "fundamentalView": "The company boasts an exceptional ROE of 66.51% and zero debt, supported by a massive net profit of Rs.1445.85 Cr against Rs.9.76 Cr revenue, creating an unsustainable net profit margin of 14809.29%.",
+   "headline": "GOCL Corporation Exhibits Massive Profitability Against Declining Short Term Momentum",
+   "summary": "The stock demonstrates weak short-term momentum with a 10.9% decline over thirty days, alongside high valuation metrics. Business quality is exceptional, underpinned by an extraordinarily high return on equity of 66.51% and a zero debt structure.",
+   "technicalView": "The price trades near its 52-week low of Rs.315.65, sitting 11.4% below the 52-week high of Rs.368.70 with subdued volume at 0.49x the 30-day average.",
+   "fundamentalView": "ROE stands at an elite 66.51% with zero debt to equity, complemented by a substantial net profit margin of 14,809.29% on net profit of Rs.1445.85 Cr.",
    "positives": [
-    "Debt-free balance sheet with a debt-to-equity ratio of exactly 0.0 providing immense financial stability",
-    "Exceptional Return on Equity of 66.51% reflecting highly efficient capital allocation and profitability",
-    "Strong liquidity position demonstrated by a robust current ratio standing firmly at 7.69"
+    "Debt-to-equity ratio of 0.0 indicates a completely debt-free balance sheet position.",
+    "Return on Equity of 66.51% demonstrates exceptional capital allocation efficiency.",
+    "Robust Current Ratio of 7.69 highlights outstanding short-term liquidity buffer."
    ],
    "concerns": [
-    "Extreme anomaly in financial reporting with net profit of Rs.1445.85 Cr vastly exceeding revenue of Rs.9.76 Cr",
-    "Weak near-term momentum evidenced by a negative 10.9% return over the past thirty trading days",
-    "Trading precariously close to its 52-week low of Rs.315.65 with below-average volume participation at 0.49x"
+    "Short-term price momentum is negative, reflected in a 10.9% loss over thirty days.",
+    "Subdued trading volume at 0.49x the 30-day average indicates lower market participation.",
+    "Revenue of Rs.9.76 Cr is exceptionally small compared to the reported net profit of Rs.1445.85 Cr."
    ],
-   "watchFor": "Quarterly disclosures explaining the extraordinary profit outperforming core revenue by a massive margin.",
+   "watchFor": "Volume expansion above the 30-day average to confirm price stabilization near the 52-week low of Rs.315.65.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -422,21 +421,21 @@
    "changePct": 0.6
   },
   "WAAREEINDO": {
-   "headline": "Indosolar Limited Exhibits High ROE and Zero Debt Structure",
-   "summary": "Indosolar Limited demonstrates exceptional business quality with an 85.92% ROE and zero debt, despite a recent 30-day return correction of -8.5%. The stock trades near its 52-week high of Rs.217.81, supported by a strong net profit margin of 36.27%.",
-   "technicalView": "The stock trades at Rs.199.09, down 8.6% from its 52-week high of Rs.217.81 and 7.1% above its low of Rs.185.85, accompanied by a subdued volume surge of 0.52x against the 30-day average.",
-   "fundamentalView": "The company boasts an impressive ROE of 85.92%, a debt-to-equity ratio of 0.0, a robust net profit margin of 36.27%, and a high current ratio of 6.7.",
+   "headline": "Indosolar demonstrates exceptional return metrics amidst short-term price consolidation",
+   "summary": "Indosolar exhibits strong downward near-term momentum with an 8.5% 30-day decline while trading at an affordable valuation relative to its high profitability. The business quality is robust, highlighted by an extraordinary ROE of 85.92% and zero debt.",
+   "technicalView": "The stock trades at Rs.199.09, sitting 8.6% below its 52-week high of Rs.217.81 and 7.1% above its low of Rs.185.85, accompanied by a subdued volume surge of 0.52x the 30-day average.",
+   "fundamentalView": "The company boasts a pristine balance sheet with a debt-to-equity ratio of 0.0, an exceptional net profit margin of 36.27%, and a stellar ROE of 85.92%.",
    "positives": [
-    "Exceptional return on equity of 85.92% highlights outstanding shareholder value creation",
-    "Zero debt-to-equity ratio ensures a pristine and financially secure balance sheet",
-    "Robust net profit margin of 36.27% on revenues of Rs.679.85 Cr"
+    "Achieved an exceptional return on equity of 85.92% reflecting highly efficient capital utilization.",
+    "Maintains a completely debt-free balance sheet with a debt-to-equity ratio of 0.0.",
+    "Generated a robust net profit of Rs.246.6 Cr on revenues of Rs.679.85 Cr yielding a 36.27% margin."
    ],
    "concerns": [
-    "Negative short-term momentum with a 30-day return down by 8.5%",
-    "Subdued volume surge of 0.52x indicates a lack of strong buying interest",
-    "Trading close to the 52-week high of Rs.217.81 increases near-term correction risks"
+    "Experiencing negative short-term price momentum with a 30-day return dropping by 8.5%.",
+    "Trading volume remains subdued at 0.52x the 30-day average indicating low market participation.",
+    "Current stock price sits near the lower half of its 52-week range at Rs.199.09."
    ],
-   "watchFor": "A decisive volume breakout above the 52-week high of Rs.217.81 to confirm renewed upward momentum.",
+   "watchFor": "A breakout in trading volume above the 30-day average to signal a reversal from the recent 8.4% 10-day return decline.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -446,21 +445,21 @@
    "changePct": -0.23
   },
   "MOTOGENFIN": {
-   "headline": "Motor And General Finance Shows Strong ROE And Zero Debt",
-   "summary": "The stock demonstrates weak short-term momentum with a 30-day return of minus 6.9 percent near its 52-week low. It trades at an attractive valuation with a book value of Rs.57.41 against a price of Rs.23.89. Business quality is exceptional, backed by a debt-free balance sheet and an extraordinary ROE of 66.02 percent.",
-   "technicalView": "Price action remains subdued near the lower end of the 52-week range between Rs.22.46 and Rs.25.97, accompanied by below-average volume at 0.88x of the 30-day average.",
-   "fundamentalView": "The company boasts a zero debt-to-equity ratio, an exceptional ROE of 66.02 percent, and a massive net profit margin of 2145.3 percent on revenue of Rs.6.84 Cr.",
+   "headline": "Motor And General Finance Shows Robust ROE Amid Rental Sector Consolidation",
+   "summary": "The stock demonstrates modest near-term momentum with a 0.4% ten-day return despite a 6.9% monthly correction. Valuation is deeply discounted with a price of Rs.23.89 against a book value of Rs.57.41. Business quality is highlighted by an exceptional return on equity of 66.02% and a zero-debt capital structure.",
+   "technicalView": "Price action trades near the lower end of its 52-week range of Rs.22.46 to Rs.25.97, showing muted volume at 0.88x the thirty-day average.",
+   "fundamentalView": "The company boasts an extraordinary ROE of 66.02%, zero debt-to-equity, a net profit margin of 2145.3%, and a low price-to-book valuation.",
    "positives": [
-    "Maintains a completely debt-free balance sheet with a debt-to-equity ratio of 0.0.",
-    "Delivers an exceptionally high return on equity of 66.02 percent based on annual financials.",
-    "Trades at a deep discount with a current price of Rs.23.89 versus book value of Rs.57.41."
+    "Demonstrates an exceptional return on equity of 66.02% supporting strong capital efficiency",
+    "Maintains a completely debt-free balance sheet with a debt-to-equity ratio of 0.0",
+    "Delivers a massive net profit margin of 2145.3% on net profit of Rs.146.78 Cr"
    ],
    "concerns": [
-    "Shows negative short-term momentum with a 30-day return of minus 6.9 percent.",
-    "Operates on a relatively small revenue base of just Rs.6.84 Cr for the period.",
-    "Experiences sluggish trading activity with volume surge lagging below the 30-day average at 0.88x."
+    "Experiences weak short-term momentum with a thirty-day negative return of 6.9%",
+    "Trades close to its fifty-two-week low of Rs.22.46, showing persistent downward pressure",
+    "Shows subdued trading interest with volume at 0.88x below the thirty-day average"
    ],
-   "watchFor": "A sustained volume breakout above the 30-day average accompanying a move toward the 52-week high of Rs.25.97.",
+   "watchFor": "A sustained trading volume breakout above the thirty-day average to signal renewed market participation.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -470,21 +469,21 @@
    "changePct": 0.46
   },
   "OFSS": {
-   "headline": "Oracle Financial Services Soft Nears 52-Week Low Amid Momentum Correction",
-   "summary": "The stock is experiencing a sharp downward momentum with a 30-day return of negative 11.2 percent while sitting at its 52-week low of Rs 9250.00. Despite this correction, the business exhibits elite quality with a robust return on equity of 33.72 percent and a massive net profit margin of 34.4 percent. Valuation appears moderate relative to earnings, supported by a debt-free balance sheet and strong annual EPS of Rs 303.54.",
-   "technicalView": "Price action is weak, trading directly at the 52-week low of Rs 9250.00 and down 11.2 percent from the 52-week high of Rs 10420.00, accompanied by a modest volume surge of 1.36 times the 30-day average. Short-term momentum is firmly negative, reflected by consecutive declines of 6.7 percent over ten days and 11.2 percent over thirty days.",
-   "fundamentalView": "The company demonstrates stellar fundamental strength with an exceptional ROE of 33.72 percent, a pristine debt-to-equity ratio of 0.0, and a towering net profit margin of 34.4 percent. Valuation is anchored by an annual EPS of Rs 303.54 and a healthy book value per share of Rs 899.6.",
+   "headline": "Oracle Financial Services Software Slumps Near 52-Week Low Levels",
+   "summary": "The stock exhibits heavy short-term negative momentum with a 30-day decline of 11.2% while sitting near its 52-week low of Rs.9250.00. Valuation trades at a rich multiple over the annual EPS of Rs.303.54 despite pristine business quality metrics. Fundamentals showcase exceptional capital efficiency with a 33.72% ROE and zero debt on the balance sheet.",
+   "technicalView": "Price action trades at the 52-week low of Rs.9250.00, down 11.2% from the 52-week high of Rs.10420.00, accompanied by a 1.36x volume surge.",
+   "fundamentalView": "The company boasts a stellar 33.72% ROE, zero debt-to-equity ratio, and a robust 34.4% net profit margin on Rs.7672.1 Cr revenue.",
    "positives": [
-    "Immaculate debt-free balance sheet with a debt-to-equity ratio of precisely 0.0 for absolute safety",
-    "Exceptional profitability underscored by a towering net profit margin of 34.4 percent on revenues of Rs 7672.1 Cr",
-    "Outstanding capital efficiency demonstrated by a strong return on equity of 33.72 percent and ROA of 26.57 percent"
+    "Delivers an exceptional return on equity of 33.72% backed by strong asset utilization.",
+    "Maintains a pristine balance sheet with zero debt-to-equity and a high current ratio of 5.44.",
+    "Generates robust profitability with a high net profit margin of 34.4% on annual revenues."
    ],
    "concerns": [
-    "Severe negative near-term momentum reflected in a steep 30-day return loss of 11.2 percent",
-    "Stock price currently languishing at its 52-week low of Rs 9250.00 with no immediate reversal signals",
-    "Heightened selling pressure indicated by a volume surge of 1.36 times the 30-day average during price declines"
+    "Experiencing sharp negative momentum with a 30-day return dropping by 11.2%.",
+    "Trading near its 52-week low of Rs.9250.00 reflecting persistent selling pressure over the period.",
+    "Volume surge of 1.36x above the 30-day average indicates heavier liquidation during the recent decline."
    ],
-   "watchFor": "Watch for a stabilization in price action and volume contraction near the crucial 52-week low support level of Rs 9250.00.",
+   "watchFor": "A potential stabilization in price action around the 52-week low support level accompanied by a decline in selling volume.",
    "category": "Top Fundamentals",
    "categories": [
     "Top Fundamentals"
@@ -494,21 +493,21 @@
    "changePct": -0.44
   },
   "PNB": {
-   "headline": "Punjab National Bank exhibits strong momentum trading near highs",
-   "summary": "The stock demonstrates robust short-term momentum with a 23.6% return over the past 30 days, though fundamentals remain unavailable in the dataset. Trading just 5.7% below its 52-week high of Rs.155.33, the equity trades close to peak valuation levels.",
-   "technicalView": "The stock trades at Rs.146.50, remaining close to its 52-week high of Rs.155.33 and 27.3% above its 52-week low of Rs.115.05, accompanied by a subdued volume surge of 0.83x against the 30-day average.",
+   "headline": "Punjab National Bank Exhibits Strong Short-Term Momentum Near Resistance",
+   "summary": "Punjab National Bank demonstrates robust short-term momentum with a 23.6 percent thirty-day return despite trading slightly below its yearly high. Valuation and business quality remain subject to broader public banking sector dynamics, supported by the current price sitting 27.3 percent above its 52-week low. Fundamental data is not provided in the current dataset, necessitating reliance on available price and volume metrics.",
+   "technicalView": "The stock shows a positive trend with a 23.6 percent 30-day return, trading at Rs.146.50, which is just 5.7 percent below its 52-week high of Rs.155.33. Volume is subdued at 0.83x of the 30-day average, indicating cautious participation near current resistance levels.",
    "fundamentalView": "No fundamental data available",
    "positives": [
-    "Delivered a strong 30-day return of 23.6% showcasing intense recent buying interest.",
-    "Current price of Rs.146.50 sits firmly near the 52-week high of Rs.155.33.",
-    "Maintained positive momentum with a 2.6% return over the trailing 10-day period."
+    "Strong short-term price momentum evidenced by a robust 23.6 percent thirty-day return",
+    "Trading near the upper end of its range, sitting 27.3 percent above the 52-week low",
+    "Healthy recovery trajectory with the current price only 5.7 percent below the 52-week high of Rs.155.33"
    ],
    "concerns": [
-    "Volume surge of 0.83x relative to the 30-day average indicates lackluster participation during recent sessions.",
-    "Trading only 5.7% below the 52-week high increases susceptibility to profit booking.",
-    "Absence of fundamental metrics prevents validation of underlying business quality and balance sheet health."
+    "Subdued trading volume at 0.83x of the thirty-day average indicates weaker buying conviction near highs",
+    "Daily pullback of 0.68 percent reflects minor profit booking following recent strong gains",
+    "Proximity to the 52-week high of Rs.155.33 may present short-term overhead resistance for the stock"
    ],
-   "watchFor": "Volume expansion above the 30-day average accompanying a decisive breakout past the Rs.155.33 52-week high.",
+   "watchFor": "A decisive volume-backed breakout above the 52-week high of Rs.155.33 to confirm continuation of the current uptrend.",
    "category": "Large Cap",
    "categories": [
     "Large Cap"
@@ -518,21 +517,21 @@
    "changePct": -0.68
   },
   "DIVISLAB": {
-   "headline": "Divi Laboratories Exhibits Strong Momentum Near 52 Week Highs",
-   "summary": "The stock demonstrates exceptional 30-day momentum with a 28.1% return, trading near its 52-week high of Rs.11716.50. Fundamental quality is underscored by a zero-debt balance sheet and a robust net profit margin of 24.32%. Valuation is elevated, reflecting strong operational performance with a high current ratio of 5.43.",
-   "technicalView": "Price action shows sustained strength sitting just 1.3% below the 52-week high of Rs.11716.50, backed by a 30-day return of 28.1% on moderate volume surge of 0.84x.",
-   "fundamentalView": "The company maintains a pristine balance sheet with zero debt to equity, alongside a solid 15.32% ROE and healthy 24.32% net profit margin.",
+   "headline": "Divi's Laboratories shows strong momentum near 52-week high levels",
+   "summary": "Divi's Laboratories displays robust short-term momentum with a 28.1% gain over the last 30 days, trading near its 52-week high of Rs.11716.50. The company exhibits exceptional business quality supported by zero debt and a high net profit margin of 24.32%, though the current valuation reflects these premium metrics.",
+   "technicalView": "The stock trades at Rs.11560.00, just 1.3% below its 52-week high of Rs.11716.50 and 29.2% above its 52-week low of Rs.8950.00, accompanied by a modest 30-day return of 28.1% on a 0.84x volume surge.",
+   "fundamentalView": "The company maintains pristine financial health with a debt-to-equity ratio of 0.0, a robust net profit margin of 24.32%, and a strong current ratio of 5.43, alongside a solid ROE of 15.32%.",
    "positives": [
-    "Pristine zero debt to equity ratio reflects exceptional financial stability and conservative management.",
-    "Robust net profit margin of 24.32% highlights strong pricing power and manufacturing efficiency.",
-    "Healthy current ratio of 5.43 ensures superior short term liquidity and operational flexibility."
+    "Debt-free balance sheet with a debt-to-equity ratio of exactly 0.0 ensuring high financial flexibility.",
+    "Robust net profit margin of 24.32% on total annual revenues of Rs.10560.0 Cr.",
+    "Strong liquidity position evidenced by an exceptionally high current ratio of 5.43."
    ],
    "concerns": [
-    "Trading just 1.3% below the 52-week high of Rs.11716.50 introduces potential near term consolidation risks.",
-    "Volume surge of 0.84x relative to the 30-day average indicates waning participation during recent gains.",
-    "Return on Equity of 15.32% remains moderate relative to premium valuation multiples."
+    "Trading near the 52-week high of Rs.11716.50 leaves limited margin for near-term error.",
+    "Volume surge ratio of 0.84x indicates sub-average participation during recent upward price movement.",
+    "Return on Equity of 15.32% is moderate given the strong net profit margin and low leverage."
    ],
-   "watchFor": "Sustained volume expansion above the 30-day average accompanying a decisive breakout past the 52-week high of Rs.11716.50.",
+   "watchFor": "Sustained volume expansion above the 30-day average to confirm price breakout above the Rs.11716.50 52-week high.",
    "category": "Large Cap",
    "categories": [
     "Large Cap"
@@ -542,21 +541,21 @@
    "changePct": -0.61
   },
   "MAXHEALTH": {
-   "headline": "Max Healthcare Surges With Strong Momentum Near Record Highs",
-   "summary": "Max Healthcare demonstrates robust short-term momentum with a 25.7% thirty-day return trading near its 52-week peak. The stock trades at a high valuation backed by a healthy net profit margin of 17.23% and manageable leverage. Business quality is supported by a solid return on equity and substantial annual net profits.",
-   "technicalView": "The stock shows strong bullish price action trading just 1.7% below its 52-week high of Rs.1089.55 backed by a 1.24x volume surge.",
-   "fundamentalView": "The company delivers a 13.42% ROE and a 17.23% net profit margin with a conservative debt-to-equity ratio of 0.3237.",
+   "headline": "Max Healthcare Surges With Strong Momentum Near 52-Week Highs",
+   "summary": "Max Healthcare demonstrates robust short-term momentum with a 25.7 percent 30-day return, trading close to its 52-week high of Rs.1089.55. The company maintains a healthy net profit margin of 17.23 percent alongside manageable leverage with a debt-to-equity ratio of 0.32.",
+   "technicalView": "The stock trades near its 52-week high of Rs.1089.55, currently sitting 31.4 percent above its 52-week low of Rs.815.00, supported by a 1.24x volume surge.",
+   "fundamentalView": "The company posts a solid ROE of 13.42 percent and a net profit margin of 17.23 percent on Rs.8373.45 Cr revenue, though the current ratio stands slightly tight at 0.89.",
    "positives": [
-    "Robust thirty-day return of 25.7% reflecting exceptional short-term price momentum and buying interest.",
-    "Healthy net profit margin of 17.23% on substantial annual revenue of Rs.8373.45 Cr.",
-    "Conservative debt-to-equity ratio of 0.3237 indicating a sound and manageable capital structure."
+    "Delivered a strong 30-day return of 25.7 percent reflecting robust near-term buying momentum.",
+    "Achieved a healthy net profit margin of 17.23 percent on total revenue of Rs.8373.45 Cr.",
+    "Maintained conservative financial leverage with a manageable debt-to-equity ratio of 0.3237."
    ],
    "concerns": [
-    "Sub-optimal current ratio of 0.89 signalling potential short-term liquidity and working capital pressures.",
-    "Trading near the 52-week high of Rs.1089.55 increases vulnerability to near-term profit booking.",
-    "Moderate return on equity of 13.42% relative to premium valuation expectations in healthcare."
+    "Current ratio of 0.89 indicates potential near-term liquidity pressure requiring careful working capital management.",
+    "Trading just 1.7 percent below its 52-week high of Rs.1089.55 increases immediate correction risk.",
+    "Return on Equity of 13.42 percent leaves room for improvement compared to top-tier peers."
    ],
-   "watchFor": "Sustained volume above the 1.24x average on a decisive break past the 52-week high of Rs.1089.55.",
+   "watchFor": "Sustained volume above the 1.24x average as the stock tests its 52-week high of Rs.1089.55.",
    "category": "Large Cap",
    "categories": [
     "Large Cap"
@@ -566,21 +565,21 @@
    "changePct": -0.92
   },
   "HDFCBANK": {
-   "headline": "HDFC Bank demonstrates robust momentum nearing fifty-two week highs",
-   "summary": "The stock exhibits strong short-term momentum with a 20.6 percent thirty-day return, trading just 0.6 percent below its fifty-two week high of Rs.862.00. Valuation and business quality reflect strong market participation supported by a volume surge of 1.41 times the thirty-day average. No fundamental data available.",
-   "technicalView": "Price action remains exceptionally strong, trading 26.0 percent above its fifty-two week low of Rs.680.20 with solid volume backing of 1.41x the thirty-day average as it tests resistance near the Rs.862.00 peak.",
-   "fundamentalView": "No fundamental data available",
+   "headline": "HDFC Bank demonstrates robust momentum nearing its 52-week high",
+   "summary": "The stock exhibits strong short-term momentum with a 20.6% 30-day return, trading just 0.6% below its 52-week high. Volume participation remains healthy at 1.41x the 30-day average despite a minor daily dip of 0.55%. Fundamental data is currently unavailable in the provided dataset.",
+   "technicalView": "Price action shows a powerful uptrend trading at Rs.857.25, hovering near the 52-week high of Rs.862.00 and up 26.0% from the 52-week low of Rs.680.20, supported by an above-average volume surge of 1.41x.",
+   "fundamentalView": "No fundamental data available.",
    "positives": [
-    "Delivered an impressive 20.6 percent return over the past thirty trading days.",
-    "Current price of Rs.857.25 sits merely 0.6 percent below the fifty-two week high of Rs.862.00.",
-    "Trading volume surged to 1.41 times the thirty-day average indicating strong institutional interest."
+    "Delivered a strong 30-day return of 20.6% demonstrating robust short-term price momentum.",
+    "Current price of Rs.857.25 is within 0.6% of the 52-week high of Rs.862.00.",
+    "Trading volume surged to 1.41x the 30-day average indicating strong institutional interest."
    ],
    "concerns": [
-    "Proximity to the fifty-two week high of Rs.862.00 may invite profit booking resistance.",
-    "Slight negative daily change of 0.55 percent hints at minor intraday selling pressure.",
-    "Rapid thirty-day gain of 20.6 percent increases vulnerability to short-term consolidation phases."
+    "Proximity to the 52-week high of Rs.862.00 may trigger immediate profit booking.",
+    "Daily decline of 0.55% shows slight hesitation near major resistance levels.",
+    "Substantial 26.0% rally from the 52-week low of Rs.680.20 increases valuation stretch risks."
    ],
-   "watchFor": "A decisive daily close above the fifty-two week high of Rs.862.00 on expanding volume.",
+   "watchFor": "A decisive daily close above the 52-week high of Rs.862.00 on sustained high volume.",
    "category": "Large Cap",
    "categories": [
     "Large Cap"
@@ -590,21 +589,21 @@
    "changePct": -0.55
   },
   "UNIONBANK": {
-   "headline": "Union Bank of India shows strong short-term momentum recovery",
-   "summary": "Union Bank demonstrates strong positive momentum with a 21.3 percent thirty-day return and moderate trading volumes. Trading near its fifty-two week high of 218.85 rupees, the stock trades at 23.0 percent above its low of 171.68 rupees. Fundamental data regarding return on equity, debt, and profit margins is currently unavailable for comprehensive assessment.",
-   "technicalView": "The stock trades at 211.10 rupees, sitting 3.5 percent below its 52-week high of 218.85 rupees. Volume surge remains subdued at 0.94x the 30-day average despite a robust 21.3 percent 30-day return.",
+   "headline": "Union Bank of India demonstrates robust short-term momentum near highs",
+   "summary": "Union Bank of India exhibits strong short-term momentum with a 21.3% thirty-day return, trading just 3.5% below its 52-week high of Rs.218.85. Business quality and valuation metrics remain unassessed as no fundamental data was provided in the dataset. Trading activity reflects steady interest with volume near the thirty-day average at 0.94x.",
+   "technicalView": "The stock shows a strong upward trend, trading at Rs.211.10, which is 23.0% above its 52-week low of Rs.171.68 and only 3.5% below its 52-week high of Rs.218.85, accompanied by steady volume at 0.94x the thirty-day average.",
    "fundamentalView": "No fundamental data available",
    "positives": [
-    "Delivered a strong 30-day return of 21.3 percent indicating robust short-term price momentum.",
-    "Current price of 211.10 rupees is situated close to the 52-week high of 218.85 rupees.",
-    "Maintained positive momentum with a 4.0 percent return over the trailing 10-day period."
+    "Demonstrates robust short-term momentum with a strong 21.3% return over the past thirty days.",
+    "Maintains strong price proximity, trading just 3.5% below the 52-week high of Rs.218.85.",
+    "Shows solid recovery from cyclical lows, sitting 23.0% above the 52-week low of Rs.171.68."
    ],
    "concerns": [
-    "Volume surge of 0.94x against the 30-day average suggests lack of strong institutional participation.",
-    "Price is trading only 3.5 percent below its 52-week high creating potential resistance risk.",
-    "Absence of fundamental financial metrics prevents assessment of underlying asset quality and debt."
+    "Trades close to the 52-week high of Rs.218.85, which may introduce near-term profit-booking resistance.",
+    "Volume surge is slightly below average at 0.94x compared to the thirty-day moving baseline.",
+    "Lacks comprehensive fundamental data metrics to evaluate underlying operational margins and debt levels."
    ],
-   "watchFor": "A decisive volume-backed breakout above the 52-week high of 218.85 rupees.",
+   "watchFor": "A decisive daily volume breakout above the 52-week high of Rs.218.85.",
    "category": "Large Cap",
    "categories": [
     "Large Cap"
@@ -614,21 +613,21 @@
    "changePct": 0.43
   },
   "GLENMARK": {
-   "headline": "Glenmark Pharmaceuticals hits new 52-week high amid strong momentum",
-   "summary": "Glenmark Pharmaceuticals demonstrates robust price momentum with a 26.2% 30-day return, trading at its 52-week high of Rs.2834.90. However, valuation and business quality are constrained by negative profitability indicators, including a -2.38% net profit margin and an annual EPS of Rs.-7.12. Despite these fundamental hurdles, the company maintains a conservative balance sheet with zero debt.",
-   "technicalView": "The stock is trading at its 52-week high of Rs.2834.90, sitting 30.8% above its 52-week low of Rs.2166.60, supported by a solid 7.4% 10-day return and moderate volume of 0.80x the 30-day average.",
-   "fundamentalView": "Fundamentals reflect distress with a negative ROE of -0.83%, a net profit margin of -2.38% on Rs.8440.1 Cr revenue, and negative annual EPS of Rs.-7.12, offset by a clean zero debt-to-equity ratio and a stable current ratio of 1.66.",
+   "headline": "Glenmark Pharmaceuticals Hits New 52-Week High Amid Strong Momentum",
+   "summary": "Glenmark exhibits strong positive momentum with a 26.2% thirty-day return, though fundamentals remain pressured by a negative ROE of -0.83% and net profit margin of -2.38%. The company trades at a rich valuation with a book value of Rs.855.79 against the current price of Rs.2834.90, backed by zero debt.",
+   "technicalView": "The stock trades at its 52-week high of Rs.2834.90 after gaining 26.2% over thirty days, currently sitting 30.8% above its 52-week low of Rs.2166.60 on a volume surge of 0.80x relative to the thirty-day average.",
+   "fundamentalView": "Fundamentals show strain with a negative ROE of -0.83%, a net profit margin of -2.38%, and an annual EPS of Rs.-7.12 on revenues of Rs.8440.1 Cr, despite maintaining a clean balance sheet with zero debt to equity.",
    "positives": [
-    "Maintains a pristine balance sheet with zero debt to equity supporting financial stability.",
-    "Strong short-term price momentum reflected in a significant 26.2% return over the past 30 days.",
-    "Current ratio of 1.66 indicates adequate short-term liquidity to manage operational obligations efficiently."
+    "Completely debt-free balance sheet with a debt-to-equity ratio of 0.0.",
+    "Healthy liquidity profile supported by a current ratio of 1.66.",
+    "Strong short-term price momentum delivering a 26.2% return over thirty days."
    ],
    "concerns": [
-    "Generates negative shareholder returns with a Return on Equity of -0.83% based on annual data.",
-    "Operates at a loss with a net profit margin of -2.38% and negative annual EPS of Rs.-7.12.",
-    "Trading at the peak 52-week high of Rs.2834.90 without confirming volume expansion, showing a 0.80x volume surge."
+    "Negative return on equity of -0.83% reflecting ongoing operational unprofitability.",
+    "Negative net profit margin of -2.38% resulting in a net loss of Rs.-200.8 Cr.",
+    "Current stock price at Rs.2834.90 represents a significant premium over the book value of Rs.855.79."
    ],
-   "watchFor": "Watch for a sustained breakout above the current 52-week high accompanied by expanding volume above the 30-day average.",
+   "watchFor": "Sustained volume expansion above the 0.80x thirty-day average to confirm continuation at the 52-week high.",
    "category": "Mid Cap",
    "categories": [
     "Mid Cap"
@@ -638,21 +637,21 @@
    "changePct": 3.46
   },
   "LAURUSLABS": {
-   "headline": "Laurus Labs Trades Near Record Highs Amid Strong Momentum",
-   "summary": "The stock demonstrates strong short-term momentum with a 23 percent thirty-day return, trading just below its fifty-two-week high. Valuation reflects premium pricing with a price-to-book ratio around twenty-four, supported by a moderate net profit margin of thirteen percent. Business quality is underlined by a return on equity of sixteen percent and a manageable debt-to-equity ratio below zero point five.",
-   "technicalView": "The stock trades at Rs 2504.40, virtually flat on the day and within striking distance of its 52-week high of Rs 2505.00. Volume remains moderate at 0.93x the 30-day average, while sitting 27.1 percent above its 52-week low of Rs 1970.00.",
-   "fundamentalView": "The company delivers a solid return on equity of 16.39 percent alongside a healthy net profit margin of 13.07 percent. Balance sheet leverage remains controlled with a debt-to-equity ratio of 0.4414, though valuation stands elevated with a book value per share of Rs 100.61.",
+   "headline": "Laurus Labs Nears 52-Week High Amid Strong Momentum",
+   "summary": "Laurus Labs exhibits strong momentum with a 23% 30-day return, trading just 0.02% below its 52-week high of Rs.2505.40. The business demonstrates solid quality with an ROE of 16.39% and a healthy net profit margin of 13.07%. However, valuation appears elevated with an annual EPS of Rs.16.47 supporting the current price.",
+   "technicalView": "The stock trades near its 52-week high of Rs.2505.00, up 27.1% from its 52-week low of Rs.1970.00, backed by a 30-day return of 23.0% and steady volume at 0.93x of the 30-day average.",
+   "fundamentalView": "The company maintains a manageable debt-to-equity ratio of 0.4414 alongside a solid ROE of 16.39% and a net profit margin of 13.07% on Rs.6812.9 Cr in revenue.",
    "positives": [
-    "Delivers a healthy return on equity of 16.39 percent on an annual net profit of Rs 890.14 Cr.",
-    "Maintains a conservative debt-to-equity ratio of 0.4414 indicating a well-managed capital structure.",
-    "Achieves a solid net profit margin of 13.07 percent on total revenue of Rs 6812.9 Cr."
+    "Robust thirty-day return of 23.0% demonstrates strong near-term buying momentum in the stock.",
+    "Healthy return on equity of 16.39% indicates efficient utilization of shareholder funds by management.",
+    "Comfortable debt-to-equity ratio of 0.4414 reflects a prudent capital structure with limited financial leverage risk."
    ],
    "concerns": [
-    "Trades near its 52-week high of Rs 2505.00 leading to a steep price-to-book multiple over twenty-four.",
-    "Generates a modest annual EPS of Rs 16.47 relative to the current market price of Rs 2504.40.",
-    "Exhibits sub-average volume momentum with a 30-day volume surge ratio of just 0.93x."
+    "Stock trades near its 52-week high of Rs.2505.00, leaving very little room for short-term error.",
+    "Current annual EPS of Rs.16.47 implies a very high valuation multiple at the current share price.",
+    "Volume surge of 0.93x the thirty-day average indicates participation is slightly below recent historical averages."
    ],
-   "watchFor": "Sustained volume expansion above 1x average to confirm price breakout above the 52-week high of Rs 2505.00.",
+   "watchFor": "Sustained volume expansion above the 30-day average to confirm a decisive breakout past the 52-week high of Rs.2505.00.",
    "category": "Mid Cap",
    "categories": [
     "Mid Cap"
@@ -662,21 +661,21 @@
    "changePct": -0.02
   },
   "BANKINDIA": {
-   "headline": "Bank of India rallies sharply near 52-week highs with strong momentum",
-   "summary": "The stock demonstrates robust short-term momentum with a 20.8% return over thirty days, trading just 1.3% below its 52-week peak. Volume expansion supports the recent advance, though underlying fundamental metrics remain absent from the dataset.",
-   "technicalView": "Price action trades strongly at Rs. 162.50, sitting just -1.3% away from the 52-week high of Rs. 164.70 and up 28.6% from lows. Volume is elevated at 1.29x the 30-day average, confirming active buying interest in the established uptrend.",
-   "fundamentalView": "No fundamental data available",
+   "headline": "Bank of India rallies sharply near 52-week highs with strong momentum.",
+   "summary": "The stock demonstrates robust short-term momentum with a 20.8% thirty-day return, trading just 1.3% below its 52-week high of Rs.164.70. Volume activity is expanding with a 1.29x surge against the thirty-day average, signaling active market participation. No fundamental data available.",
+   "technicalView": "The stock trades at Rs.162.50, positioned aggressively near its 52-week high of Rs.164.70 and 28.6% above its 52-week low of Rs.126.32, backed by a 1.29x volume surge.",
+   "fundamentalView": "No fundamental data available.",
    "positives": [
-    "Impressive 30-day return of 20.8% highlights strong aggressive buying momentum in the stock.",
-    "Current price of Rs. 162.50 is positioned merely 1.3% below the 52-week high.",
-    "Trading volume expansion at 1.29x the 30-day average validates the ongoing price breakout."
+    "Delivered a strong 30-day return of 20.8%, reflecting aggressive short-term buying momentum.",
+    "Trading near the 52-week high of Rs.164.70, currently sitting down by just 1.3%.",
+    "Volume surged to 1.29x of the 30-day average, indicating strong institutional or retail participation."
    ],
    "concerns": [
-    "Trading near the 52-week high of Rs. 164.70 increases vulnerability to sudden profit booking.",
-    "Absence of fundamental metrics leaves return on equity, debt, and profit margins completely unverified.",
-    "Rapid 10-day return of 5.5% suggests the asset may be temporarily overbought in the short term."
+    "Trading near 52-week highs increases vulnerability to sudden profit-booking and short-term exhaustion.",
+    "A 10-day return of 5.5% combined with a 30-day surge of 20.8% highlights overextended technical conditions.",
+    "Absence of fundamental financial metrics prevents verification of underlying earnings and asset quality."
    ],
-   "watchFor": "Watch for a sustained daily close above the 52-week high of Rs. 164.70 accompanied by continued above-average volume.",
+   "watchFor": "A decisive breakout and sustained daily close above the 52-week high of Rs.164.70 with continued above-average volume.",
    "category": "Mid Cap",
    "categories": [
     "Mid Cap"
@@ -686,21 +685,21 @@
    "changePct": 1.38
   },
   "GODREJPROP": {
-   "headline": "Godrej Properties Exhibits Strong Momentum Trading Near 52 Week Highs",
-   "summary": "The stock demonstrates exceptional short-term momentum with a 23.6% thirty-day return while trading just 3.1% below its 52-week high of Rs.2004.30. Valuation remains premium with a high return on equity of 9.51% and a robust net profit margin of 35.87%. Business quality is supported by negligible debt and strong profitability backed by Rs.1840.66 Cr in net profit.",
-   "technicalView": "The stock price of Rs.1943.00 is consolidating near its 52-week high of Rs.2004.30 after delivering a 23.6% return over the past 30 days. Volume remains steady at 1.03x the 30-day average, while the price sits comfortably 29.8% above its 52-week low of Rs.1496.50.",
-   "fundamentalView": "The company maintains a pristine balance sheet with a near-zero debt to equity ratio of 0.0033 and a strong net profit margin of 35.87%. Return on equity stands at 9.51% alongside an annual EPS of Rs.61.43 on revenues of Rs.5131.43 Cr.",
+   "headline": "Godrej Properties Shows Strong Momentum Near 52-Week High Levels",
+   "summary": "The stock demonstrates solid short-term momentum with a 23.6% thirty-day return, trading just 3.1% below its 52-week high of Rs.2004.30. It features exceptional business quality backed by a high net profit margin of 35.87% and negligible leverage at 0.0033 debt-to-equity. However, valuation appears elevated as the stock trades at over three times its book value of Rs.642.59 alongside a modest ROE of 9.51%.",
+   "technicalView": "The price action remains in a robust medium-term uptrend, sitting 29.8% above its 52-week low of Rs.1496.50 on normal volume with a 1.03x surge against the 30-day average.",
+   "fundamentalView": "The company maintains pristine financial health with a 0.0033 debt-to-equity ratio and robust profitability, generating Rs.1840.66 Cr in net profit on Rs.5131.43 Cr revenue for a 35.87% net margin, though the ROE stands at a modest 9.51%.",
    "positives": [
-    "Demonstrates robust profitability with an impressive net profit margin of 35.87% on revenues of Rs.5131.43 Cr.",
-    "Maintains a virtually debt-free balance sheet with a negligible debt to equity ratio of 0.0033.",
-    "Delivered strong recent price momentum with a thirty-day return of 23.6% near highs."
+    "Delivered a strong 23.6% return over the past 30 days reflecting robust short-term momentum.",
+    "Maintains an exceptionally low debt-to-equity ratio of 0.0033 indicating negligible financial leverage risks.",
+    "Achieved a high net profit margin of 35.87% on annual revenues of Rs.5131.43 Cr."
    ],
    "concerns": [
-    "Return on assets remains subdued at 2.25% despite generating a net profit of Rs.1840.66 Cr.",
-    "Current ratio of 1.27 indicates relatively modest short-term liquidity buffer for operational needs.",
-    "Stock trades at a rich valuation with book value per share standing at Rs.642.59."
+    "Trades at a rich valuation of Rs.1943.00, which is significantly above its book value per share of Rs.642.59.",
+    "Return on Equity remains subdued at 9.51% despite high net profit margins and strong revenue generation.",
+    "Return on Assets is relatively low at 2.25% indicating moderate capital efficiency in asset utilization."
    ],
-   "watchFor": "Sustained volume expansion above the 1.03x average to decisively break past the 52-week high of Rs.2004.30.",
+   "watchFor": "A decisive volume-backed breakout above the 52-week high of Rs.2004.30 to sustain the current upward momentum.",
    "category": "Mid Cap",
    "categories": [
     "Mid Cap"
@@ -710,21 +709,21 @@
    "changePct": -3.06
   },
   "UNOMINDA": {
-   "headline": "Uno Minda demonstrates robust momentum near record highs with pristine balance sheet",
-   "summary": "The stock exhibits strong momentum with a 22.6% return over the past 30 days despite a minor 2.59% daily pullback. It trades at a premium valuation backed by a solid 16.77% ROE and negligible debt. Business quality is underpinned by a 6.61% net profit margin on revenues of Rs.14,699.65 Cr.",
-   "technicalView": "The stock trades near its 52-week high of Rs.1390.00, sitting 28.1% above its 52-week low of Rs.1057.00 with a subdued volume surge of 0.69x the 30-day average.",
-   "fundamentalView": "Fundamentals feature a healthy ROE of 16.77%, near-zero debt-to-equity of 0.0032, and a net profit margin of 6.61% generating Rs.971.69 Cr in net profit.",
+   "headline": "Uno Minda demonstrates robust momentum near record high levels",
+   "summary": "Uno Minda shows strong short-term momentum with a 22.6% thirty-day return, trading just 2.6% below its 52-week high of Rs. 1390.00. The company exhibits exceptional business quality backed by a pristine debt-to-equity ratio of 0.0032 and a healthy ROE of 16.77%. Valuations remain elevated, supported by solid net profit margins of 6.61% on revenues of Rs. 14699.65 Cr.",
+   "technicalView": "The stock trades near its 52-week high of Rs. 1390.00, up 28.1% from its 52-week low of Rs. 1057.00, on moderate volume at 0.69x the 30-day average.",
+   "fundamentalView": "The company delivers a solid 16.77% ROE and negligible debt-to-equity of 0.0032, complemented by a 6.61% net profit margin and annual EPS of Rs. 16.87.",
    "positives": [
-    "Extremely low debt-to-equity ratio of 0.0032 indicates a virtually debt-free capital structure.",
-    "Strong return on equity of 16.77% demonstrates efficient generation of shareholder returns.",
-    "Robust trailing 30-day return of 22.6% highlights strong ongoing short-term price momentum."
+    "Virtually debt-free balance sheet with an exceptionally low debt-to-equity ratio of 0.0032.",
+    "Strong capital efficiency demonstrated by a solid return on equity of 16.77%.",
+    "Robust top-line scale generating substantial annual revenues of Rs. 14,699.65 Cr."
    ],
    "concerns": [
-    "Subdued volume surge of 0.69x against the 30-day average signals weakening buyer participation.",
-    "Tight current ratio of 1.14 points to limited short-term liquidity buffers for obligations.",
-    "Trading just 2.6% below its 52-week high of Rs.1390.00 increases near-term correction risks."
+    "Subdued trading participation with volume at 0.69x the 30-day average during recent sessions.",
+    "Tight short-term liquidity buffer reflected by a modest current ratio of 1.14.",
+    "Trading near peak valuations only 2.6% below the 52-week high of Rs. 1390.00."
    ],
-   "watchFor": "Volume expansion above the 30-day average to confirm a decisive breakout past the 52-week high of Rs.1390.00.",
+   "watchFor": "A sustained volume breakout above the 52-week high of Rs. 1390.00.",
    "category": "Mid Cap",
    "categories": [
     "Mid Cap"
@@ -735,20 +734,20 @@
   },
   "SHILCTECH": {
    "headline": "Shilchar Technologies Tests 52-Week Lows Amid Sharp Correction",
-   "summary": "The stock exhibits heavy short-term momentum erosion with 30-day returns down 20.2%, trading just 2.2% above its 52-week low of Rs.3058.90. Valuation remains supported by a pristine debt-free balance sheet, robust profitability with a 24.26% net profit margin, and an impressive ROE of 32.22%. The transformers and parts business demonstrates strong fundamental quality backed by an annual EPS of Rs.138.25 and a high current ratio of 5.3.",
-   "technicalView": "The price action remains in a clear corrective trend, dropping 20.2% over 30 days to hover near the 52-week low of Rs.3058.90 with a modest volume surge of 1.39x against the 30-day average.",
-   "fundamentalView": "The company boasts an exceptional ROE of 32.22% and a debt-to-equity ratio of 0.0, complemented by robust net profit margins of 24.26% on annual revenues of Rs.651.94 Cr.",
+   "summary": "The stock shows severe negative momentum with 30-day returns down 20.2% while trading near its 52-week low of Rs.3058.90. Despite the correction, business quality remains exceptionally strong supported by a zero-debt balance sheet and a high ROE of 32.22%. Valuation trades at a rich multiple with a book value per share of Rs.429.05 against a current price of Rs.3126.40.",
+   "technicalView": "Price action reflects a strong downtrend, currently hovering just 2.2% above the 52-week low of Rs.3058.90 and 20.3% below the 52-week high of Rs.3924.50. Volume surged modestly to 1.39x the 30-day average during today's 2.15% gain.",
+   "fundamentalView": "The company exhibits exceptional fundamentals with a 32.22% ROE, zero debt-to-equity, and a robust 24.26% net profit margin on revenue of Rs.651.94 Cr.",
    "positives": [
-    "Delivers a stellar Return on Equity of 32.22% demonstrating high capital efficiency.",
-    "Maintains a completely debt-free balance sheet with a debt-to-equity ratio of 0.0.",
-    "Generates strong profitability with a high net profit margin of 24.26% on Rs.651.94 Cr revenue."
+    "Debt-free status with a clean debt-to-equity ratio of 0.0 strengthening the balance sheet.",
+    "Exceptional return on equity of 32.22% demonstrates high capital efficiency for shareholders.",
+    "Robust net profit margin of 24.26% yielding Rs.158.16 Cr in net profit from Rs.651.94 Cr revenue."
    ],
    "concerns": [
-    "Experiences intense downward momentum with a steep 30-day return decline of 20.2%.",
-    "Trades perilously close to its 52-week low of Rs.3058.90 with a mere 2.2% buffer.",
-    "Declined by 20.3% from its 52-week high of Rs.3924.50 reflecting significant investor capitulation."
+    "Severe short-term weakness with a 10-day return of minus 12.1% and 30-day return of minus 20.2%.",
+    "Trading precariously close to its 52-week low of Rs.3058.90, sitting merely 2.2% above this floor.",
+    "High current ratio of 5.3 indicates potential underutilization of assets and working capital."
    ],
-   "watchFor": "Watch for a decisive volume-backed hold or breakdown of the 52-week low support level at Rs.3058.90.",
+   "watchFor": "Watch for a decisive volume-backed breakout above the 52-week low support zone to confirm trend stabilization.",
    "category": "Long Term Pick",
    "categories": [
     "Long Term Pick"
@@ -758,8 +757,100 @@
    "changePct": 2.15
   }
  },
+ "radar": {
+  "1W": {
+   "picks": [
+    {
+     "sym": "HILINFRA",
+     "name": "HIGHWAY INFRASTRUCTU",
+     "return": 29.8,
+     "reason": "Shows robust fundamental backing with a solid 14.06% ROE and manageable leverage, ensuring higher sustainability of momentum."
+    },
+    {
+     "name": "SOLARWORLD ENERGY SO",
+     "sym": "SOLARWORLD",
+     "return": 26.7,
+     "reason": "Benefiting from clean energy tailwinds, backed by a decent 14.21% ROE and low debt-to-equity ratio."
+    },
+    {
+     "name": "HMA AGRO INDUSTRIES ",
+     "sym": "HMAAGRO",
+     "return": 22.4,
+     "reason": "Combines strong short-term momentum with fundamental strength, featuring a 17.16% ROE and negligible debt."
+    }
+   ]
+  },
+  "2W": {
+   "picks": [
+    {
+     "name": "DCM SHRIRAM IND LTD",
+     "sym": "DCMSRIND",
+     "return": 54.2,
+     "reason": "Delivered strong multi-week momentum supported by a double-digit ROE of 11.41%, though debt levels require close monitoring."
+    },
+    {
+     "name": "HMA AGRO INDUSTRIES ",
+     "sym": "HMAAGRO",
+     "return": 51.5,
+     "reason": "Maintains sustained buying interest backed by strong earnings quality and a healthy 17.16% ROE."
+    },
+    {
+     "name": "SHREE RAMA MULTI TEC",
+     "sym": "SHREERAMA",
+     "return": 34.9,
+     "reason": "Demonstrating steady medium-term momentum backed by a respectable 13.95% ROE and low leverage."
+    }
+   ]
+  },
+  "1M": {
+   "picks": [
+    {
+     "name": "GREAVES COTTON LTD.",
+     "sym": "GREAVESCOT",
+     "return": 77.6,
+     "reason": "Captured exceptional monthly momentum backed by strong brand equity and manageable debt-to-equity of 0.22."
+    },
+    {
+     "name": "HMA AGRO INDUSTRIES ",
+     "sym": "HMAAGRO",
+     "return": 75.9,
+     "reason": "Extended stellar performance with high fundamental support from a 17.16% ROE and near-zero debt."
+    },
+    {
+     "name": "RAMKY INFRA LTD",
+     "sym": "RAMKY",
+     "return": 45.2,
+     "reason": "Driven by infrastructure sector optimism, underpinned by solid 13.1% ROE and controlled leverage."
+    }
+   ]
+  },
+  "6M": {
+   "picks": [
+    {
+     "sym": "N/A",
+     "name": "N/A",
+     "return": 0.0,
+     "reason": "No 6-month data provided in the dataset for evaluation."
+    },
+    {
+     "sym": "N/A",
+     "name": "N/A",
+     "return": 0.0,
+     "reason": "No 6-month data provided in the dataset for evaluation."
+    },
+    {
+     "sym": "N/A",
+     "name": "N/A",
+     "return": 0.0,
+     "reason": "No 6-month data provided in the dataset for evaluation."
+    }
+   ]
+  },
+  "marketPulse": "The current momentum landscape is heavily dominated by low-priced micro and small-cap stocks showing speculative spikes rather than broad-based institutional buying. While select fundamentally sound counters with decent ROEs are participating, investors should exercise caution due to elevated volatility and high concentration in lower-tier equities."
+ },
+ "radarUpdatedAt": "2026-12-17T20:45:46Z",
  "calibration": {
-  "updatedAt": "2026-12-16T23:15:28Z",
+  "updatedAt": "2026-12-17T20:45:57Z",
   "accuracy": {
    "BUY": {
     "avg": -0.02,
@@ -880,22 +971,22 @@
    ]
   ],
   "aiReport": {
-   "overallVerdict": "The model is currently inverted, generating negative average returns for BUY signals (-0.02%) and positive returns for AVOID signals (0.12%), requiring an urgent overhaul of trend-following and momentum weights.",
+   "overallVerdict": "The model is currently inverted, generating negative average returns (-0.02%) for BUY signals and positive average returns (0.12%) for AVOID signals, indicating that low scores outperform high scores.",
    "calibrationScore": "2/10",
    "confidenceLevel": "High",
    "factorInsights": [
-    "5-Day Momentum exhibits a strong negative predictive power of -0.41, indicating severe mean-reversion in the current dataset.",
-    "SMA20 Direction has a negative power of -0.19, rewarding declining moving averages rather than rising ones.",
-    "Top wins are concentrated in low-score buckets (scores 39-46 yielding +43.5% to +49.8%), proving the scoring logic currently favors contrarian setups."
+    "5-Day Momentum has a strong negative predictive power of -0.41, showing that recent short-term gains strongly precede pullbacks.",
+    "SMA20 Direction displays a significant negative power of -0.19, rewarding mean-reversion rather than trend-following.",
+    "Top wins are concentrated in the AVOID score range (<40), while extreme negative misses like ROLEXRINGS occurred in the HOLD range."
    ],
    "weightJustification": [
-    "Price vs SMA20 weight is increased from 10pts to 22pts to capture structural trend alignment given the suggested shift.",
-    "RSI weight is increased from 12pts to 22pts to better filter overbought and oversold conditions based on power metrics.",
-    "SMA20 Direction weight is increased from 8pts to 18pts to heavily penalize negative directional power (-0.19) and align with optimal predictive factors."
+    "Price vs SMA20 weight was increased by +12pts (from 10pts to 22pts) because its current power is -0.02, requiring a higher allocation to capture mean-reversion dynamics.",
+    "SMA20 Direction weight was increased by +10pts (from 8pts to 18pts) based on its strong negative power of -0.19.",
+    "RSI weight was increased by +10pts (from 12pts to 22pts) to properly account for its negative power of -0.06 and penalize overbought conditions."
    ],
    "recommendations": [
-    "Invert the scoring logic for momentum-based factors to capitalize on the observed mean-reversion tendencies.",
-    "Implement a stop-loss mechanism to mitigate catastrophic tail risks seen in top misses like ROLEXRINGS (-90.44%)."
+    "Invert the scoring logic entirely so that low-scoring assets generate BUY signals and high-scoring assets generate AVOID signals to align with empirical returns.",
+    "Implement strict stop-loss mechanisms to mitigate extreme tail-risk outliers like ROLEXRINGS and FMCGIETF that suffer losses exceeding 89%."
    ]
   },
   "dataPoints": 41400,
