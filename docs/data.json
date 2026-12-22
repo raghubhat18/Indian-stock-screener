@@ -2,256 +2,256 @@
     {
         "ticker": "RELIANCE",
         "name": "Reliance Industries Ltd.",
-        "price": NaN,
+        "price": 1235.0,
         "cap": "Large",
         "sector": "Energy",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -0.04,
+            "1W": -2.83,
+            "1M": -10.34,
+            "1Y": -20.29,
+            "2Y": -3.82,
+            "3Y": 4.4,
+            "4Y": 6.55,
+            "5Y": 15.24
         }
     },
     {
         "ticker": "TCS",
         "name": "Tata Consultancy Services Ltd.",
-        "price": NaN,
+        "price": 2533.0,
         "cap": "Large",
         "sector": "IT",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": 0.77,
+            "1W": -3.69,
+            "1M": 6.6,
+            "1Y": -17.95,
+            "2Y": -38.59,
+            "3Y": -19.7,
+            "4Y": -12.11,
+            "5Y": -19.42
         }
     },
     {
         "ticker": "HDFCBANK",
         "name": "HDFC Bank Ltd.",
-        "price": NaN,
+        "price": 864.7,
         "cap": "Large",
         "sector": "Banking & Finance",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -0.43,
+            "1W": -1.09,
+            "1M": 2.21,
+            "1Y": -12.23,
+            "2Y": -4.72,
+            "3Y": 18.15,
+            "4Y": 14.36,
+            "5Y": 27.87
         }
     },
     {
         "ticker": "ITC",
         "name": "ITC Ltd.",
-        "price": NaN,
+        "price": 301.9,
         "cap": "Large",
         "sector": "FMCG",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": 0.3,
+            "1W": 0.94,
+            "1M": 0.94,
+            "1Y": -20.86,
+            "2Y": -26.84,
+            "3Y": -19.19,
+            "4Y": 8.4,
+            "5Y": 80.86
         }
     },
     {
         "ticker": "LT",
         "name": "Larsen & Toubro Ltd.",
-        "price": NaN,
+        "price": 4259.0,
         "cap": "Large",
         "sector": "Capital Goods",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -0.72,
+            "1W": -0.05,
+            "1M": 1.19,
+            "1Y": 5.56,
+            "2Y": 9.97,
+            "3Y": 43.44,
+            "4Y": 119.97,
+            "5Y": 139.51
         }
     },
     {
         "ticker": "KPITTECH",
         "name": "KPIT Technologies Ltd.",
-        "price": NaN,
+        "price": 559.1,
         "cap": "Mid",
         "sector": "IT",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -0.47,
+            "1W": 1.39,
+            "1M": 7.73,
+            "1Y": -54.35,
+            "2Y": -62.92,
+            "3Y": -61.66,
+            "4Y": -16.06,
+            "5Y": 14.93
         }
     },
     {
         "ticker": "VOLTAS",
         "name": "Voltas Ltd.",
-        "price": NaN,
+        "price": 1194.0,
         "cap": "Mid",
         "sector": "Consumer Durables",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": 1.5,
+            "1W": -3.34,
+            "1M": -3.32,
+            "1Y": -13.03,
+            "2Y": -31.73,
+            "3Y": 47.34,
+            "4Y": 50.04,
+            "5Y": 2.74
         }
     },
     {
         "ticker": "BHARATFORG",
         "name": "Bharat Forge Ltd.",
-        "price": NaN,
+        "price": 1880.0,
         "cap": "Mid",
         "sector": "Capital Goods",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": 0.0,
+            "1W": -4.81,
+            "1M": 7.43,
+            "1Y": 34.14,
+            "2Y": 40.32,
+            "3Y": 71.45,
+            "4Y": 130.48,
+            "5Y": 184.24
         }
     },
     {
         "ticker": "MRF",
         "name": "MRF Ltd.",
-        "price": NaN,
+        "price": 129590.0,
         "cap": "Mid",
         "sector": "Automobile",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -0.39,
+            "1W": -1.29,
+            "1M": -0.99,
+            "1Y": -15.46,
+            "2Y": -0.47,
+            "3Y": 16.84,
+            "4Y": 48.07,
+            "5Y": 85.24
         }
     },
     {
         "ticker": "CDSL",
         "name": "Central Depository Services (India) Ltd.",
-        "price": NaN,
+        "price": 1383.2,
         "cap": "Small",
         "sector": "Capital Markets",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -1.45,
+            "1W": -2.45,
+            "1M": -3.27,
+            "1Y": -8.56,
+            "2Y": -26.13,
+            "3Y": 56.76,
+            "4Y": 135.97,
+            "5Y": 95.87
         }
     },
     {
         "ticker": "ANGELONE",
         "name": "Angel One Ltd.",
-        "price": NaN,
+        "price": 378.3,
         "cap": "Small",
         "sector": "Capital Markets",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -4.81,
+            "1W": -5.9,
+            "1M": 8.61,
+            "1Y": 49.29,
+            "2Y": 15.16,
+            "3Y": 29.01,
+            "4Y": 174.72,
+            "5Y": 252.89
         }
     },
     {
         "ticker": "CYIENT",
         "name": "Cyient Ltd.",
-        "price": NaN,
+        "price": 1494.8,
         "cap": "Small",
         "sector": "IT",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": 2.05,
+            "1W": 5.98,
+            "1M": 29.36,
+            "1Y": 29.32,
+            "2Y": -22.73,
+            "3Y": -17.01,
+            "4Y": 100.2,
+            "5Y": 69.85
         }
     },
     {
         "ticker": "CEATLTD",
         "name": "CEAT Ltd.",
-        "price": NaN,
+        "price": 3405.2,
         "cap": "Small",
         "sector": "Automobile",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -2.27,
+            "1W": -7.76,
+            "1M": -3.89,
+            "1Y": -7.79,
+            "2Y": 1.66,
+            "3Y": 67.97,
+            "4Y": 107.38,
+            "5Y": 227.17
         }
     },
     {
         "ticker": "CENTURYPLY",
         "name": "Century Plyboards (India) Ltd.",
-        "price": NaN,
+        "price": 607.85,
         "cap": "Small",
         "sector": "Materials",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -1.09,
+            "1W": -1.94,
+            "1M": -8.03,
+            "1Y": -27.53,
+            "2Y": -22.65,
+            "3Y": -4.83,
+            "4Y": 6.26,
+            "5Y": 6.16
         }
     },
     {
         "ticker": "HFCL",
         "name": "HFCL Ltd.",
-        "price": NaN,
+        "price": 174.0,
         "cap": "Small",
         "sector": "Telecom",
         "returns": {
-            "1D": NaN,
-            "1W": NaN,
-            "1M": NaN,
-            "1Y": NaN,
-            "2Y": NaN,
-            "3Y": NaN,
-            "4Y": NaN,
-            "5Y": NaN
+            "1D": -1.01,
+            "1W": -5.0,
+            "1M": -7.45,
+            "1Y": 161.66,
+            "2Y": 33.21,
+            "3Y": 161.81,
+            "4Y": 127.7,
+            "5Y": 129.29
         }
     }
 ]
